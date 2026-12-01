@@ -1,911 +1,358 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0C4A4E">
 <title>Grand Fifty Suites #105 — Guest Guidebook</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-  :root{
-    --ink:#123B3E;
-    --ink-deep:#0B2A2C;
-    --sand:#FBF3E2;
-    --sand-dim:#F1E6CC;
-    --brass:#1B8F86;
-    --brass-soft:#5FC2B6;
-    --coral:#E4674B;
-    --seafoam:#5C7D79;
-    --line: rgba(27,143,134,0.28);
-    --display: 'Fraunces', serif;
-    --body: 'Inter', -apple-system, sans-serif;
-    --mono: 'IBM Plex Mono', monospace;
-  }
-  *{box-sizing:border-box; margin:0; padding:0;}
-  html{scroll-behavior:smooth;}
-  body{
-    background:
-      radial-gradient(circle at 8% 12%, rgba(27,143,134,0.12), transparent 38%),
-      radial-gradient(circle at 92% 18%, rgba(95,194,182,0.12), transparent 38%),
-      radial-gradient(circle at 12% 88%, rgba(27,143,134,0.10), transparent 38%),
-      radial-gradient(circle at 90% 92%, rgba(95,194,182,0.10), transparent 38%),
-      repeating-linear-gradient(135deg, rgba(27,143,134,0.045) 0px, rgba(27,143,134,0.045) 1px, transparent 1px, transparent 46px),
-      var(--sand);
-    color:var(--ink);
-    font-family:var(--body);
-    line-height:1.55;
-    -webkit-font-smoothing:antialiased;
-  }
-  @media (prefers-reduced-motion: reduce){
-    *{animation-duration:0.01ms !important; transition-duration:0.01ms !important;}
-  }
+:root{
+  --cream:#FBF6EC; --sand:#F2E9D8; --sand2:#E9DDC6; --teal:#0C4A4E; --teal2:#12696D; --turq:#1FA9A5; --turq-soft:#DDF1EF;
+  --brass:#B8893B; --brass-soft:#F4E7C9; --ink:#16373A; --muted:#5B7274; --white:#fff;
+  --r:20px; --shadow:0 8px 28px rgba(12,74,78,.10); --shadow-s:0 2px 10px rgba(12,74,78,.08);
+  --serif:'Cormorant Garamond',Georgia,'Times New Roman',serif; --sans:'DM Sans',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--cream);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.55;padding-bottom:96px}
+a{color:inherit}
+button{font:inherit;cursor:pointer}
+.wrap{max-width:760px;margin:0 auto;padding:0 18px}
 
-  .wrap{max-width:720px; margin:0 auto; padding:0 32px;}
+/* top bar */
+.top{position:sticky;top:0;z-index:30;background:rgba(251,246,236,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--sand2)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:56px}
+.brand{font-family:var(--serif);font-weight:700;font-size:19px;color:var(--teal);letter-spacing:.2px;text-decoration:none;display:flex;align-items:center;gap:9px}
+.brand i{width:9px;height:9px;border-radius:50%;background:var(--brass);display:inline-block}
+.lang{display:flex;background:var(--sand);border-radius:999px;padding:3px}
+.lang button{border:0;background:transparent;padding:5px 11px;border-radius:999px;font-size:12.5px;font-weight:700;color:var(--muted);letter-spacing:.6px}
+.lang button.on{background:var(--teal);color:#fff}
 
-  /* ---------- WAVE TEXTURE ---------- */
-  .waves{position:absolute; inset:0; overflow:hidden; opacity:0.5; pointer-events:none;}
-  .waves svg{width:100%; position:absolute; bottom:-2px;}
+/* hero */
+.hero{position:relative;overflow:hidden;background:linear-gradient(170deg,#0C4A4E 0%,#12696D 52%,#1FA9A5 100%);color:#fff;border-radius:0 0 34px 34px}
+.hero .art{position:absolute;inset:0;opacity:.95}
+.hero img.photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,45,48,.25),rgba(8,45,48,.72))}
+.hero .in{position:relative;padding:54px 18px 44px}
+.kicker{font-size:12px;letter-spacing:3.2px;font-weight:700;color:var(--brass-soft);text-transform:uppercase}
+.hero h1{font-family:var(--serif);font-weight:600;font-size:clamp(44px,11vw,70px);line-height:.95;margin:12px 0 14px}
+.hero h1 em{font-style:italic;font-weight:500;color:#F6DDA6}
+.hero p{max-width:520px;margin:0 0 18px;color:#EAF6F4;font-size:16.5px}
+.pill{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);color:#fff;padding:9px 15px;border-radius:999px;text-decoration:none;font-weight:600;font-size:14px;backdrop-filter:blur(4px)}
 
-  /* ---------- LANGUAGE SWITCH ---------- */
-  .langbar{
-    position:sticky; top:0; z-index:50;
-    background:rgba(251,243,226,0.88);
-    backdrop-filter:blur(8px);
-    border-bottom:1px solid var(--line);
-  }
-  .langbar-inner{
-    max-width:720px; margin:0 auto; padding:10px 32px;
-    display:flex; justify-content:flex-end; gap:6px;
-  }
-  .lang-btn{
-    font-family:var(--mono);
-    font-size:11px;
-    letter-spacing:0.06em;
-    color:var(--seafoam);
-    background:transparent;
-    border:1px solid var(--line);
-    border-radius:100px;
-    padding:5px 12px;
-    cursor:pointer;
-    transition:background 0.2s ease, color 0.2s ease;
-  }
-  .lang-btn.active{
-    background:var(--brass-soft);
-    color:var(--ink);
-    border-color:var(--brass-soft);
-    font-weight:600;
-  }
+/* facts */
+.facts{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:-26px 0 0;position:relative;z-index:2}
+.fact{background:var(--white);border-radius:16px;padding:12px 4px;text-align:center;box-shadow:var(--shadow-s)}
+.fact b{display:block;font-family:var(--serif);font-size:19px;color:var(--teal);line-height:1.15;white-space:nowrap}
+.fact span{font-size:9.5px;letter-spacing:.9px;white-space:nowrap;color:var(--muted);font-weight:700;text-transform:uppercase}
 
-  /* ---------- HERO ---------- */
-  .hero{
-    position:relative;
-    padding:56px 0 56px;
-    background:
-      radial-gradient(ellipse 120% 80% at 50% 0%, rgba(27,143,134,0.14), transparent 60%),
-      var(--sand);
-    border-bottom:1px solid var(--line);
-    overflow:hidden;
-  }
-  .eyebrow{
-    font-family:var(--mono);
-    font-size:11px;
-    letter-spacing:0.18em;
-    text-transform:uppercase;
-    color:var(--brass);
-    display:flex;
-    align-items:center;
-    gap:10px;
-  }
-  .eyebrow::before{
-    content:'';
-    width:18px; height:1px; background:var(--brass);
-  }
-  h1.property{
-    font-family:var(--display);
-    font-optical-sizing:auto;
-    font-weight:500;
-    font-size:44px;
-    line-height:1.05;
-    letter-spacing:-0.01em;
-    margin-top:18px;
-    color:var(--ink);
-  }
-  h1.property em{
-    font-style:italic;
-    color:var(--brass-soft);
-    font-weight:400;
-  }
-  .hero-sub{
-    margin-top:14px;
-    font-size:16px;
-    color:var(--seafoam);
-    max-width:38ch;
-  }
-  .hero-map{
-    display:inline-flex;
-    align-items:center;
-    gap:6px;
-    margin-top:14px;
-    font-family:var(--mono);
-    font-size:12px;
-    color:var(--brass);
-    text-decoration:none;
-    border-bottom:1px solid var(--line);
-    padding-bottom:2px;
-  }
-  .hero-map:hover{color:var(--ink); border-color:var(--brass);}
-  .hero-meta{
-    margin-top:32px;
-    display:flex;
-    gap:28px;
-    font-family:var(--mono);
-    font-size:12px;
-    color:var(--seafoam);
-  }
-  .hero-meta div span{display:block; color:var(--brass); font-size:10px; letter-spacing:0.1em; text-transform:uppercase; margin-bottom:4px;}
-  .hero-meta div b{color:var(--ink); font-weight:500; font-size:14px; font-family:var(--body);}
+h2.sec{font-family:var(--serif);font-size:34px;line-height:1.05;margin:26px 0 6px;color:var(--teal)}
+.eyebrow{font-size:11.5px;letter-spacing:2.6px;font-weight:700;color:var(--brass);text-transform:uppercase;margin-top:26px}
+.lead{color:var(--muted);margin:0 0 14px}
 
-  /* ---------- SECTION SCAFFOLD ---------- */
-  section{padding:56px 0; border-bottom:1px solid var(--line);}
-  section:last-of-type{border-bottom:none;}
-  .section-head{margin-bottom:28px;}
-  .section-label{
-    font-family:var(--mono);
-    font-size:11px;
-    letter-spacing:0.16em;
-    text-transform:uppercase;
-    color:var(--brass);
-  }
-  h2{
-    font-family:var(--display);
-    font-weight:500;
-    font-size:28px;
-    margin-top:8px;
-    color:var(--ink);
-    letter-spacing:-0.01em;
-  }
-  p{font-size:16px; color:var(--seafoam);}
-  p + p{margin-top:12px;}
+/* tiles */
+.tiles{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:14px}
+.tile{display:flex;flex-direction:column;gap:6px;text-align:left;background:var(--white);border:1px solid var(--sand2);border-radius:var(--r);padding:16px 14px 15px;box-shadow:var(--shadow-s);text-decoration:none;color:var(--ink);transition:transform .15s,box-shadow .15s}
+.tile:active{transform:scale(.98)}
+.tile:hover{box-shadow:var(--shadow);transform:translateY(-2px)}
+.tile .ic{width:44px;height:44px;border-radius:14px;background:var(--turq-soft);display:grid;place-items:center;color:var(--teal2)}
+.tile .ic svg{width:24px;height:24px;stroke:currentColor;fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.tile b{font-family:var(--serif);font-size:21px;line-height:1.1;color:var(--teal)}
+.tile small{color:var(--muted);font-size:13px;line-height:1.35}
 
-  /* ---------- KEYCARD (signature element) ---------- */
-  .keycard{
-    position:relative;
-    background:#FFFFFF;
-    color:var(--ink);
-    border-radius:14px;
-    padding:26px 26px 24px;
-    box-shadow:0 24px 48px -20px rgba(0,0,0,0.55);
-    overflow:hidden;
-    opacity:0;
-    transform:translateY(14px);
-    animation:cardIn 0.7s ease forwards 0.15s;
-  }
-  @keyframes cardIn{ to{opacity:1; transform:translateY(0);} }
-  .keycard::before{
-    content:'';
-    position:absolute;
-    top:0; bottom:0; left:0;
-    width:10px;
-    background:repeating-linear-gradient(
-      to bottom,
-      var(--brass) 0px, var(--brass) 6px,
-      transparent 6px, transparent 14px
-    );
-  }
-  .keycard .kc-notch{
-    position:absolute;
-    top:50%; right:-11px;
-    width:22px; height:22px;
-    background:var(--sand);
-    border-radius:50%;
-    transform:translateY(-50%);
-  }
-  .kc-row{display:flex; justify-content:space-between; align-items:flex-start; padding-left:14px;}
-  .kc-label{font-family:var(--mono); font-size:10px; letter-spacing:0.14em; text-transform:uppercase; color:#6E938F;}
-  .kc-value{font-family:var(--mono); font-size:16px; font-weight:500; margin-top:6px; color:var(--ink); word-break:break-word;}
-  .kc-wifi-block{padding-left:14px; display:flex; flex-direction:column; gap:14px;}
-  .kc-divider{height:1px; background:repeating-linear-gradient(to right, #C7DDD9 0, #C7DDD9 4px, transparent 4px, transparent 9px); margin:18px 0 18px 14px;}
-  .kc-note{
-    padding-left:14px;
-    font-size:14px;
-    color:#5B5140;
-    font-family:var(--body);
-  }
-  .kc-note b{color:var(--ink);}
-  .kc-wifi-connect{
-    display:flex;
-    align-items:center;
-    gap:12px;
-    padding-left:14px;
-    margin-top:14px;
-  }
-  .kc-wifi-connect img{
-    border-radius:6px;
-    border:1px solid #C7DDD9;
-    flex-shrink:0;
-  }
-  .kc-wifi-connect span{
-    font-size:12px;
-    color:#5B5140;
-    font-family:var(--body);
-    line-height:1.4;
-  }
+/* cards */
+.card{background:var(--white);border:1px solid var(--sand2);border-radius:var(--r);padding:18px;box-shadow:var(--shadow-s);margin-top:14px}
+.card h3{font-family:var(--serif);font-size:23px;margin:0 0 6px;color:var(--teal)}
+.card p{margin:0 0 8px}
+.card p:last-child{margin-bottom:0}
+.tag{display:inline-block;font-size:10.5px;letter-spacing:1.6px;font-weight:700;color:var(--teal2);background:var(--turq-soft);padding:4px 9px;border-radius:999px;text-transform:uppercase}
+.wifi{display:grid;grid-template-columns:1fr auto;gap:14px;align-items:center;background:linear-gradient(135deg,var(--teal),var(--teal2));color:#fff;border:0}
+.wifi h3{color:#fff}
+.wifi .row{display:flex;flex-direction:column;gap:2px;margin:8px 0}
+.wifi .lbl{font-size:10.5px;letter-spacing:1.6px;font-weight:700;color:#BFE7E4;text-transform:uppercase}
+.wifi .val{font-weight:700;font-size:18px;letter-spacing:.4px;word-break:break-all}
+.wifi .qr{background:#fff;border-radius:14px;padding:8px;width:116px;height:116px}
+.wifi .qr svg{width:100%;height:100%;display:block}
+.copy{margin-top:8px;border:1.5px solid rgba(255,255,255,.55);background:rgba(255,255,255,.12);color:#fff;border-radius:999px;padding:8px 16px;font-weight:700;font-size:13.5px}
+.copy.ok{background:var(--brass);border-color:var(--brass)}
+.small{font-size:13.5px;color:#D5EFEC;margin:8px 0 0}
 
-  /* ---------- STEP LIST (jacuzzi) ---------- */
-  .steps{list-style:none; margin-top:18px; counter-reset:step;}
-  .steps li{
-    counter-increment:step;
-    display:flex;
-    gap:16px;
-    padding:16px 0;
-    border-top:1px solid var(--line);
-  }
-  .steps li:last-child{border-bottom:1px solid var(--line);}
-  .steps li::before{
-    content:counter(step);
-    font-family:var(--mono);
-    font-size:13px;
-    color:var(--ink);
-    background:var(--brass-soft);
-    width:26px; height:26px;
-    border-radius:50%;
-    display:flex; align-items:center; justify-content:center;
-    flex-shrink:0;
-  }
-  .steps li p{font-size:15.5px; color:var(--ink); padding-top:2px;}
-  .callout{
-    margin-top:18px;
-    background:rgba(228,103,75,0.1);
-    border:1px solid rgba(228,103,75,0.35);
-    border-radius:10px;
-    padding:14px 16px;
-    font-size:14.5px;
-    color:#8A3220;
-  }
-  .callout b{color:var(--coral);}
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:999px;padding:12px 20px;font-weight:700;font-size:15px;text-decoration:none;border:0}
+.btn.p{background:var(--teal);color:#fff}
+.btn.g{background:var(--brass);color:#fff}
+.btn.o{background:transparent;color:var(--teal);border:1.5px solid var(--teal)}
+.btn.w{background:#25D366;color:#fff}
+.btns{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
 
-  /* ---------- INFO GRID (parking etc) ---------- */
-  .info-item{padding:18px 0; border-top:1px solid var(--line);}
-  .info-item:last-child{border-bottom:1px solid var(--line);}
-  .info-item h3{font-family:var(--body); font-weight:600; font-size:15px; color:var(--ink); margin-bottom:6px;}
+/* promo blocks */
+.promo{position:relative;overflow:hidden;border-radius:26px;padding:24px 20px;margin-top:18px;color:#fff;box-shadow:var(--shadow)}
+.promo.re{background:linear-gradient(140deg,#0C4A4E,#12696D)}
+.promo.tr{background:linear-gradient(140deg,#1b2f55,#2a4a80)}
+.promo .k{font-size:11.5px;letter-spacing:2.6px;font-weight:700;color:#F6DDA6;text-transform:uppercase}
+.promo h3{font-family:var(--serif);font-size:31px;line-height:1.05;margin:8px 0 8px;color:#fff;font-weight:600}
+.promo p{margin:0 0 6px;color:#E6F3F2}
+.promo.tr p{color:#E2E9F5}
+.promo ul{margin:10px 0 0;padding:0;list-style:none}
+.promo li{padding:5px 0 5px 26px;position:relative;color:#fff}
+.promo li:before{content:"";position:absolute;left:2px;top:12px;width:12px;height:7px;border-left:2.5px solid #F6DDA6;border-bottom:2.5px solid #F6DDA6;transform:rotate(-45deg)}
+.promo .brandline{margin-top:12px;font-size:12.5px;letter-spacing:1.4px;color:#BFD9D7;text-transform:uppercase;font-weight:600}
 
-  /* ---------- HOUSE RULES ---------- */
-  .nb-group{margin-bottom:26px;}
-  .nb-group:last-child{margin-bottom:0;}
-  .nb-title{font-family:var(--mono); font-size:11px; letter-spacing:0.12em; text-transform:uppercase; color:var(--brass); margin-bottom:10px;}
-  .nb-list{list-style:none;}
-  .nb-list li{
-    padding:12px 0;
-    border-top:1px solid var(--line);
-    font-size:16px;
-    color:var(--ink);
-    display:flex;
-    justify-content:space-between;
-    align-items:baseline;
-  }
-  .nb-list li:last-child{border-bottom:1px solid var(--line);}
-  .nb-list li span{font-family:var(--mono); font-size:11px; color:var(--seafoam);}
+/* lists */
+.steps{counter-reset:s;list-style:none;margin:10px 0 0;padding:0}
+.steps li{counter-increment:s;position:relative;padding:4px 0 18px 54px;min-height:46px}
+.steps li:before{content:counter(s);position:absolute;left:0;top:0;width:38px;height:38px;border-radius:50%;background:var(--teal);color:#fff;display:grid;place-items:center;font-family:var(--serif);font-size:20px;font-weight:700}
+.steps li:after{content:"";position:absolute;left:18px;top:42px;bottom:2px;width:2px;background:var(--sand2)}
+.steps li:last-child:after{display:none}
+.note{background:var(--brass-soft);border-radius:16px;padding:14px 16px;margin-top:12px;border-left:4px solid var(--brass);color:#5a4313}
+.hours{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.hr{background:var(--white);border:1px solid var(--sand2);border-radius:16px;padding:12px 14px;box-shadow:var(--shadow-s)}
+.hr b{display:block;font-family:var(--serif);font-size:19px;color:var(--teal);line-height:1.2}
+.hr span{font-size:14px;color:var(--muted)}
+details{background:var(--white);border:1px solid var(--sand2);border-radius:16px;margin-top:10px;box-shadow:var(--shadow-s);overflow:hidden}
+summary{list-style:none;padding:15px 16px;font-family:var(--serif);font-size:21px;font-weight:600;color:var(--teal);display:flex;justify-content:space-between;align-items:center;cursor:pointer}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";font-family:var(--sans);font-size:22px;color:var(--brass);font-weight:500}
+details[open] summary:after{content:"–"}
+details ul{margin:0;padding:0 16px 14px 34px}
+details li{margin:6px 0}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:6px 0 4px}
+.chip{border:1.5px solid var(--sand2);background:var(--white);color:var(--muted);padding:8px 15px;border-radius:999px;font-weight:700;font-size:13.5px}
+.chip.on{background:var(--teal);border-color:var(--teal);color:#fff}
+.place{display:grid;grid-template-columns:54px 1fr;gap:14px}
+.place .ph{width:54px;height:54px;border-radius:16px;background:linear-gradient(135deg,var(--turq-soft),var(--brass-soft));display:grid;place-items:center;color:var(--teal2)}
+.place .ph svg{width:26px;height:26px;stroke:currentColor;fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.place h3{margin:0 0 2px}
+.maplink{display:inline-flex;align-items:center;gap:6px;margin-top:6px;font-weight:700;color:var(--teal2);text-decoration:none;font-size:14.5px}
 
-  /* ---------- PLACE CARDS ---------- */
-  .place{
-    padding:18px 0;
-    border-top:1px solid var(--line);
-  }
-  .place:last-child{border-bottom:1px solid var(--line);}
-  .place-top{
-    display:flex;
-    justify-content:space-between;
-    align-items:baseline;
-    gap:12px;
-  }
-  .place-name{font-size:15.5px; font-weight:600; color:var(--ink);}
-  .place-kind{font-family:var(--mono); font-size:10.5px; letter-spacing:0.08em; text-transform:uppercase; color:var(--brass); white-space:nowrap;}
-  .place-desc{font-size:14.5px; color:var(--seafoam); margin-top:6px; line-height:1.6;}
-  .place-map{
-    display:inline-flex;
-    align-items:center;
-    gap:5px;
-    margin-top:10px;
-    font-family:var(--mono);
-    font-size:11.5px;
-    color:var(--coral);
-    text-decoration:none;
-  }
-  .place-map:hover{text-decoration:underline;}
+/* footer band */
+.foot{margin-top:26px}
+.foot .band{display:flex;align-items:center;justify-content:space-between;gap:12px;background:var(--sand);border:1px solid var(--sand2);border-radius:18px;padding:13px 15px;margin-top:10px;text-decoration:none;color:var(--ink)}
+.foot .band b{font-family:var(--serif);font-size:19px;color:var(--teal);display:block;line-height:1.15}
+.foot .band span{font-size:13px;color:var(--muted)}
+.foot .band em{font-style:normal;font-weight:700;color:var(--brass);white-space:nowrap;font-size:14px}
+.sign{text-align:center;color:var(--muted);font-size:12.5px;margin:20px 0 0;letter-spacing:.4px}
 
-  /* ---------- CONTACT ---------- */
-  .contact-row{
-    display:flex;
-    align-items:center;
-    justify-content:space-between;
-    padding:16px 0;
-    border-top:1px solid var(--line);
-  }
-  .contact-row:last-child{border-bottom:1px solid var(--line);}
-  .contact-row .who{font-size:15px; color:var(--ink); font-weight:500;}
-  .contact-row .how{font-family:var(--mono); font-size:13.5px; color:var(--seafoam); margin-top:2px;}
-  .btn{
-    font-family:var(--body);
-    font-size:13px;
-    font-weight:600;
-    color:var(--ink);
-    background:var(--brass-soft);
-    padding:9px 16px;
-    border-radius:100px;
-    text-decoration:none;
-    white-space:nowrap;
-  }
+/* tab bar */
+.tabs{position:fixed;left:0;right:0;bottom:0;z-index:40;background:rgba(255,255,255,.96);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-top:1px solid var(--sand2);padding-bottom:env(safe-area-inset-bottom)}
+.tabs .wrap{display:grid;grid-template-columns:repeat(5,1fr);padding:0 6px}
+.tabs a{display:flex;flex-direction:column;align-items:center;gap:2px;padding:9px 2px 8px;text-decoration:none;color:var(--muted);font-size:11px;font-weight:700;letter-spacing:.2px}
+.tabs a svg{width:23px;height:23px;stroke:currentColor;fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.tabs a.on{color:var(--teal)}
+.tabs a.on svg{stroke:var(--brass)}
+.view{animation:fade .28s ease both}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.back{display:inline-flex;align-items:center;gap:6px;color:var(--teal2);font-weight:700;text-decoration:none;margin:18px 0 0;font-size:14.5px}
+.pagehead{background:linear-gradient(170deg,var(--teal),var(--teal2));color:#fff;border-radius:0 0 28px 28px;padding:26px 0 30px}
+.pagehead h1{font-family:var(--serif);font-size:clamp(36px,9vw,52px);line-height:1;margin:8px 0 0;font-weight:600}
+.pagehead .kicker{color:var(--brass-soft)}
+.pagehead p{margin:8px 0 0;color:#DDF1EF;max-width:520px}
+.pagehead .backw{color:#fff;opacity:.9;margin:0 0 14px}
+@media (max-width:380px){.facts{grid-template-columns:repeat(2,1fr)}.wifi{grid-template-columns:1fr}.wifi .qr{width:132px;height:132px}.hours{grid-template-columns:1fr}}
+@media print{.tabs,.top{display:none}}
 
-  /* ---------- REAL ESTATE SOFT PITCH ---------- */
-  .re-panel{
-    background:linear-gradient(160deg, var(--ink-deep), var(--ink));
-    border:1px solid var(--line);
-    border-radius:16px;
-    padding:30px 26px;
-    position:relative;
-  }
-  .re-panel .section-label{color:var(--brass-soft);}
-  .re-panel h2{font-size:24px; color:var(--sand);}
-  .re-panel p{color:rgba(251,243,226,0.78); font-size:15.5px; margin-top:10px;}
-  .re-brands{
-    margin-top:20px;
-    display:flex;
-    align-items:center;
-    gap:12px;
-    font-family:var(--mono);
-    font-size:11px;
-    color:var(--brass-soft);
-    letter-spacing:0.04em;
-  }
-  .re-brands .divider{width:1px; height:14px; background:var(--line);}
-  .re-cta{
-    margin-top:22px;
-    display:flex;
-    gap:12px;
-    flex-wrap:wrap;
-  }
-  .re-cta a{
-    font-family:var(--body);
-    font-size:13.5px;
-    font-weight:600;
-    padding:11px 18px;
-    border-radius:100px;
-    text-decoration:none;
-  }
-  .re-cta .primary{background:var(--coral); color:var(--sand);}
-  .re-cta .secondary{border:1px solid var(--line); color:var(--sand);}
-
-  footer{
-    padding:36px 0 60px;
-    text-align:center;
-    font-family:var(--mono);
-    font-size:11px;
-    color:rgba(18,59,62,0.55);
-    letter-spacing:0.06em;
-  }
-
-  /* fade-in-on-scroll */
-  .reveal{opacity:0; transform:translateY(16px); transition:opacity 0.6s ease, transform 0.6s ease;}
-  .reveal.visible{opacity:1; transform:translateY(0);}
-
-  a{color:inherit;}
-
-  /* ---------- DESKTOP FRAMING RAILS ---------- */
-  .rail{
-    position:fixed;
-    top:0; bottom:0;
-    width:1px;
-    background:linear-gradient(to bottom, transparent, rgba(27,143,134,0.4) 10%, rgba(27,143,134,0.4) 90%, transparent);
-    pointer-events:none;
-    display:none;
-    z-index:1;
-  }
-  @media (min-width:900px){
-    .rail{display:block;}
-    .rail-left{left:calc(50% - 392px);}
-    .rail-right{right:calc(50% - 392px);}
-  }
+.kvs{display:grid;gap:10px;margin:12px 0}
+.kv{display:flex;align-items:center;gap:10px;background:#fff;border:1px solid var(--line,#e6e1d6);border-radius:16px;padding:14px 16px;flex-wrap:wrap}
+.kv .kl{flex:1 1 100%;font-size:12px;letter-spacing:.08em;text-transform:uppercase;opacity:.65}
+.kv .kvv{flex:1;font-size:20px;letter-spacing:.02em;word-break:break-word}
+.kcopy{border:0;background:#0F4C4F;color:#fff;border-radius:999px;padding:8px 14px;font:inherit;font-size:13px;cursor:pointer}
+.kcopy.ok{background:#2f7d4f}
+.warn{background:#fdecea;border:1px solid #f1b9b2;color:#7a1f14;border-radius:16px;padding:14px 16px;margin:12px 0;line-height:1.5}
+details{background:#fff;border:1px solid var(--line,#e6e1d6);border-radius:16px;margin:10px 0;padding:0 16px}
+details summary{padding:15px 0;font-weight:600;cursor:pointer;list-style:none}
+details summary::-webkit-details-marker{display:none}
+details summary:after{content:'+';float:right;font-size:20px;line-height:1}
+details[open] summary:after{content:'–'}
+details ul{margin:0 0 14px;padding-left:20px;line-height:1.55}
+details li{margin:6px 0}
 </style>
 </head>
 <body>
-<div class="rail rail-left"></div>
-<div class="rail rail-right"></div>
-
-<div class="langbar">
-  <div class="langbar-inner">
-    <button class="lang-btn active" data-lang-btn="en">EN</button>
-    <button class="lang-btn" data-lang-btn="es">ES</button>
-    <button class="lang-btn" data-lang-btn="fr">FR</button>
-  </div>
-</div>
-
-<div class="hero">
-  <div class="waves">
-    <svg viewBox="0 0 600 120" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
-      <path d="M0,60 C100,100 200,20 300,60 C400,100 500,20 600,60 L600,120 L0,120 Z" fill="rgba(27,143,134,0.08)"/>
-      <path d="M0,80 C100,40 200,110 300,80 C400,50 500,110 600,80 L600,120 L0,120 Z" fill="rgba(27,143,134,0.14)"/>
-    </svg>
-  </div>
-  <div class="wrap">
-    <div class="eyebrow" data-i18n="eyebrow">Guest Guidebook</div>
-    <h1 class="property">Grand Fifty<br><em>Suites № 105</em></h1>
-    <p class="hero-sub" data-i18n="heroSub">A stylish two-bedroom suite on Calle 50, in the heart of downtown Playa del Carmen. Everything you need for your stay, in one place.</p>
-    <a class="hero-map" href="https://www.google.com/maps/search/?api=1&query=Grand+Fifty+Suites+Playa+del+Carmen" target="_blank" rel="noopener" data-i18n="heroMapLink">📍 View property on Google Maps ↗</a>
-    <div class="hero-meta">
-      <div><span data-i18n="checkinLabel">Check-in</span><b>3:00 PM</b></div>
-      <div><span data-i18n="checkoutLabel">Check-out</span><b>10:00 AM</b></div>
-      <div><span data-i18n="unitLabel">Unit</span><b>#105</b></div>
-    </div>
-  </div>
-</div>
-
-<div class="wrap">
-
-  <section class="reveal">
-    <div class="section-head">
-      <div class="section-label" data-i18n="hostsLabel">Your Hosts</div>
-      <h2 data-i18n="hostsTitle">Karla &amp; Craig</h2>
-    </div>
-    <p data-i18n="hostsBody">Karla is originally from Irapuato, Mexico, and has called Playa del Carmen home for the past 12 years. Craig is originally from Texas and has lived in Mexico for over 20 years. Together they run At Home Riviera Maya — we hope you love this place as much as we do, and we're just a message away if you need anything during your stay.</p>
-    <p style="margin-top:14px;"><a href="https://www.athomerivieramaya.com" target="_blank" rel="noopener" style="color:var(--brass-soft); font-weight:600; text-decoration:underline;">www.athomerivieramaya.com</a></p>
-  </section>
-
-  <section class="reveal">
-    <div class="section-head">
-      <div class="section-label" data-i18n="s1Label">01 — Getting In</div>
-      <h2 data-i18n="s1Title">Your access code</h2>
-    </div>
-    <div class="keycard">
-      <div class="kc-notch"></div>
-      <div class="kc-row">
-        <div>
-          <div class="kc-label" data-i18n="kcEntryMethod">Entry Method</div>
-          <div class="kc-value" data-i18n="kcEntryValue">Digital Deadbolt</div>
-        </div>
-        <div style="text-align:right;">
-          <div class="kc-label" data-i18n="kcUnit">Unit</div>
-          <div class="kc-value">105</div>
-        </div>
-      </div>
-      <div class="kc-divider"></div>
-      <div class="kc-wifi-block">
-        <div>
-          <div class="kc-label" data-i18n="kcWifiNetwork">WiFi Network</div>
-          <div class="kc-value">CONDO105</div>
-        </div>
-        <div>
-          <div class="kc-label" data-i18n="kcWifiPassword">Password</div>
-          <div class="kc-value">grandfifty105_82*</div>
-        </div>
-      </div>
-      <div class="kc-wifi-connect">
-        <img src="https://api.qrserver.com/v1/create-qr-code/?size=110x110&data=WIFI%3AT%3AWPA%3BS%3ACONDO105%3BP%3Agrandfifty105_82%2A%3B%3B" alt="WiFi QR code" width="82" height="82" loading="lazy">
-        <span data-i18n="kcWifiScan">Scan with your phone camera to join the WiFi automatically.</span>
-      </div>
-      <div class="kc-divider"></div>
-      <div class="kc-note" data-i18n="kcNote">
-        Your unique door code is sent through your <b>Airbnb messages</b> once the apartment is cleaned and ready for you — usually right around the 3:00 PM check-in time. No code yet? Just message us on Airbnb.
-      </div>
-    </div>
-    <p style="margin-top:18px;" data-i18n="s1Note">Check-in is any time after <b style="color:var(--ink)">3:00 PM</b>. Check-out is by <b style="color:var(--ink)">10:00 AM</b>. No need to meet anyone in person — let yourself in whenever you arrive.</p>
-    <div class="callout" data-i18n="s1LockWarning"><b>Important:</b> on the inside of the door, the lock has a small green button. Please don't press or move it — doing so will disable the code entry from the outside, and you won't be able to get back in.</div>
-  </section>
-
-  <section class="reveal">
-    <div class="section-head">
-      <div class="section-label" data-i18n="s2Label">02 — Parking</div>
-      <h2 data-i18n="s2Title">Where to park</h2>
-    </div>
-    <div class="info-item" style="border-top:none; padding-top:0;">
-      <h3 data-i18n="s2H3">Street parking</h3>
-      <p data-i18n="s2Body">There's no garage at this building — parking is on the street nearby. It's metered from roughly <b style="color:var(--ink)">10:00 AM to 10:00 PM</b>, at about <b style="color:var(--ink)">$6 pesos per hour</b>. Outside those hours, street parking is free.</p>
-    </div>
-  </section>
-
-  <section class="reveal">
-    <div class="section-head">
-      <div class="section-label" data-i18n="s4Label">03 — House Rules</div>
-      <h2 data-i18n="s4Title">While you're here</h2>
-    </div>
-    <div class="nb-group">
-      <div class="nb-title" data-i18n="s4GeneralTitle">General</div>
-      <ul class="nb-list">
-        <li><span data-i18n="s4G3">Nothing hung on windows, balconies, or common areas</span> <span></span></li>
-        <li><span data-i18n="s4G5">Pets are not permitted for guests</span> <span data-i18n="s4G5v">owners only</span></li>
-        <li><span data-i18n="s4G6">Treat building staff with courtesy and respect</span> <span></span></li>
-      </ul>
-    </div>
-    <div class="nb-group">
-      <div class="nb-title" data-i18n="s4PoolTitle">Pool</div>
-      <ul class="nb-list">
-        <li><span data-i18n="s4Pool1">Open 7:00 AM – 10:00 PM</span> <span></span></li>
-        <li><span data-i18n="s4Pool2">Swimsuit required</span> <span data-i18n="s4Pool2v">no diapers, no bare skin</span></li>
-        <li><span data-i18n="s4Pool3">Kids under 10 need an adult with them</span> <span></span></li>
-        <li><span data-i18n="s4Pool4">No glass, food, or loud speakers poolside</span> <span></span></li>
-        <li><span data-i18n="s4Pool5">No inflatables over 60cm</span> <span></span></li>
-      </ul>
-    </div>
-    <div class="nb-group">
-      <div class="nb-title" data-i18n="s4GymTitle">Gym</div>
-      <ul class="nb-list">
-        <li><span data-i18n="s4Gym1">Open 6:00 AM – 10:00 PM</span> <span></span></li>
-        <li><span data-i18n="s4Gym2">Bring a towel to wipe down equipment</span> <span></span></li>
-        <li><span data-i18n="s4Gym3">Under 16 needs an adult present</span> <span></span></li>
-      </ul>
-    </div>
-    <div class="nb-group">
-      <div class="nb-title" data-i18n="s4RoofTitle">Rooftop</div>
-      <ul class="nb-list">
-        <li><span data-i18n="s4Roof1">No grills or open flames</span> <span></span></li>
-        <li><span data-i18n="s4Roof2">No private events or loudspeakers</span> <span></span></li>
-        <li><span data-i18n="s4Roof3">Leave the space tidy after use</span> <span></span></li>
-      </ul>
-    </div>
-    <div class="nb-group">
-      <div class="nb-title" data-i18n="s4ElevTitle">Elevator</div>
-      <ul class="nb-list">
-        <li><span data-i18n="s4Elev1">No smoking, food, or drinks inside</span> <span></span></li>
-        <li><span data-i18n="s4Elev2">Please don't enter dripping wet</span> <span></span></li>
-        <li><span data-i18n="s4Elev3">Large items need admin approval first</span> <span></span></li>
-      </ul>
-    </div>
-    <p style="margin-top:18px; font-size:13px;" data-i18n="s4Footer">Full building regulations are posted at the front desk. Let's keep things easy for everyone.</p>
-  </section>
-
-  <section class="reveal">
-    <div class="section-head">
-      <div class="section-label" data-i18n="s5Label">04 — Nearby</div>
-      <h2 data-i18n="s5Title">Eat, drink, explore</h2>
-    </div>
-    <div class="nb-group">
-      <div class="nb-title" data-i18n="s5RestTitle">Restaurants &amp; cafés</div>
-
-      <div class="place">
-        <div class="place-top">
-          <div class="place-name">Fifty Brunch</div>
-          <div class="place-kind" data-i18n="p1kind">Healthy brunch</div>
-        </div>
-        <div class="place-desc" data-i18n="p1desc">Right on Calle 50, just steps from the building — fresh juices, fruit plates, and avocado sandwiches. A great light option after a big night out.</div>
-        <a class="place-map" href="https://www.google.com/maps/search/?api=1&query=Fifty+Brunch+Playa+del+Carmen" target="_blank" rel="noopener" data-i18n="mapLink">View on Google Maps ↗</a>
-      </div>
-
-      <div class="place">
-        <div class="place-top">
-          <div class="place-name">Que Huevos</div>
-          <div class="place-kind" data-i18n="p2kind">Breakfast sandwiches</div>
-        </div>
-        <div class="place-desc" data-i18n="p2desc">A short walk down to 5th Ave and Calle 48 — hugely popular for breakfast sandwiches and a big menu. Expect a short wait at peak hours, it's worth it.</div>
-        <a class="place-map" href="https://www.google.com/maps/search/?api=1&query=Que+Huevos+Playa+del+Carmen" target="_blank" rel="noopener" data-i18n="mapLink">View on Google Maps ↗</a>
-      </div>
-
-      <div class="place">
-        <div class="place-top">
-          <div class="place-name">Capitán Sándwich</div>
-          <div class="place-kind" data-i18n="p3kind">Tropical breakfast</div>
-        </div>
-        <div class="place-desc" data-i18n="p3desc">A leafy, shaded spot near 5th Ave and Calle 48 — known for hearty sandwiches like the McCallister. Great atmosphere for a relaxed breakfast or lunch.</div>
-        <a class="place-map" href="https://www.google.com/maps/search/?api=1&query=Capitan+Sandwich+Playa+del+Carmen" target="_blank" rel="noopener" data-i18n="mapLink">View on Google Maps ↗</a>
-      </div>
-
-      <div class="place">
-        <div class="place-top">
-          <div class="place-name">Ah Cacao</div>
-          <div class="place-kind" data-i18n="p4kind">Coffee &amp; chocolate</div>
-        </div>
-        <div class="place-desc" data-i18n="p4desc">Playa's well-known coffee chain, made with Mexican chocolate and beans — a few locations along 5th Ave. Great for espresso drinks, pastries, and ice cream.</div>
-        <a class="place-map" href="https://www.google.com/maps/search/?api=1&query=Ah+Cacao+Playa+del+Carmen" target="_blank" rel="noopener" data-i18n="mapLink">View on Google Maps ↗</a>
-      </div>
-
-      <div class="place">
-        <div class="place-top">
-          <div class="place-name">El Sangha-Rito</div>
-          <div class="place-kind" data-i18n="p5kind">Healthy Mexican</div>
-        </div>
-        <div class="place-desc" data-i18n="p5desc">A short walk on Avenida CTM (Calle 46) — good for lunch, with fresh ingredients and a well-loved guacamole. A bit off the beaten path, but worth it.</div>
-        <a class="place-map" href="https://www.google.com/maps/search/?api=1&query=El+Sangha+Rito+Playa+del+Carmen" target="_blank" rel="noopener" data-i18n="mapLink">View on Google Maps ↗</a>
-      </div>
-
-    </div>
-    <div class="nb-group">
-      <div class="nb-title" data-i18n="s5GrocTitle">Groceries</div>
-      <div class="place">
-        <div class="place-top">
-          <div class="place-name">OXXO</div>
-          <div class="place-kind" data-i18n="p6kind">Convenience store</div>
-        </div>
-        <div class="place-desc" data-i18n="p6desc">Just off 5th Ave for the essentials — water, snacks, and basics, open late. For a full grocery run, Chedraui Selecto on Av. 10 &amp; Calle 34 is a short taxi ride away.</div>
-        <a class="place-map" href="https://www.google.com/maps/search/?api=1&query=OXXO+5a+Avenida+Playa+del+Carmen" target="_blank" rel="noopener" data-i18n="mapLink">View on Google Maps ↗</a>
-      </div>
-    </div>
-  </section>
-
-  <section class="reveal">
-    <div class="section-head">
-      <div class="section-label" data-i18n="s5bLabel">05 — Extra Services</div>
-      <h2 data-i18n="s5bTitle">Make your stay easier</h2>
-    </div>
-    <div class="info-item" style="border-top:none; padding-top:0;">
-      <h3 data-i18n="s5bGroceryH3">Pre-arrival grocery stocking</h3>
-      <p data-i18n="s5bGroceryBody">We can have your kitchen stocked before you arrive, subject to availability. The cost is 20% of the grocery total, with a $35 USD minimum charge. Please request at least one week before arrival — just message us on Airbnb with your list.</p>
-    </div>
-    <div class="info-item">
-      <h3 data-i18n="s5bCleanH3">Mid-stay cleaning</h3>
-      <p data-i18n="s5bCleanBody">Your reservation fee already covers a cleaning after checkout. If you'd like a cleaning during your stay, it's available for $40 USD per day, subject to availability. Please request at least one week before arrival.</p>
-    </div>
-  </section>
-
-  <section class="reveal">
-    <div class="section-head">
-      <div class="section-label" data-i18n="s6Label">06 — Need Anything?</div>
-      <h2 data-i18n="s6Title">Reach us</h2>
-    </div>
-    <div class="contact-row">
-      <div>
-        <div class="who" data-i18n="s6Who1">Airbnb Message</div>
-        <div class="how" data-i18n="s6How1">Fastest &amp; preferred way to reach us</div>
-      </div>
-    </div>
-    <div class="contact-row">
-      <div>
-        <div class="who">Craig (WhatsApp)</div>
-        <div class="how" data-i18n="s6How2">+52 984 213 6512 — ONLY if Airbnb isn't working</div>
-      </div>
-      <a class="btn" href="https://wa.me/529842136512" target="_blank" rel="noopener" data-i18n="s6Btn">Message</a>
-    </div>
-  </section>
-
-  <section class="reveal" style="border-bottom:none; padding-bottom:0;">
-    <div class="re-panel">
-      <div class="section-label" data-i18n="reLabel">Before You Go</div>
-      <h2 data-i18n="reTitle">Thinking about owning<br>a place like this?</h2>
-      <p data-i18n="reBody">A lot of our guests fall in love with Playa del Carmen and start wondering what it would take to own here. If that's ever on your mind — now, or years from now — I'm a licensed real estate agent and happy to talk. No pressure, just a conversation.</p>
-      <div class="re-brands">
-        <span>At Home Realty</span>
-        <div class="divider"></div>
-        <span data-i18n="rePoweredBy">Powered by eXp Realty</span>
-      </div>
-      <div class="re-cta">
-        <a class="primary" href="https://exprealtymx.com/guides/welcome.html" target="_blank" rel="noopener" data-i18n="reCta1">Learn More &rarr;</a>
-        <a class="secondary" href="https://wa.me/529842136512" target="_blank" rel="noopener" data-i18n="reCta2">WhatsApp Craig</a>
-      </div>
-    </div>
-  </section>
-
-</div>
-
-<footer>Grand Fifty Suites #105 · At Home Riviera Maya</footer>
+<header class="top"><div class="wrap">
+  <a class="brand" href="#/" aria-label="Home"><i></i>At Home Riviera Maya</a>
+  <div class="lang" id="lang"><button data-l="en">EN</button><button data-l="es">ES</button><button data-l="fr">FR</button></div>
+</div></header>
+<main id="app"></main>
+<nav class="tabs" id="tabs"><div class="wrap"></div></nav>
 
 <script>
-  const translations = {
-    en: {
-      eyebrow: "Guest Guidebook",
-      heroSub: "A stylish two-bedroom suite on Calle 50, in the heart of downtown Playa del Carmen. Everything you need for your stay, in one place.",
-      heroMapLink: "📍 View property on Google Maps ↗",
-      checkinLabel: "Check-in", checkoutLabel: "Check-out", unitLabel: "Unit",
-      hostsLabel: "Your Hosts", hostsTitle: "Karla &amp; Craig",
-      hostsBody: "Karla is originally from the state of Guanajuato, Mexico, and has called Playa del Carmen home for the past 12 years. Craig is originally from Texas and has lived in Mexico for over 20 years. Together they run At Home Riviera Maya — we hope you love this place as much as we do, and we're just a message away if you need anything during your stay.",
-      s1Label: "01 — Getting In", s1Title: "Your access code",
-      kcEntryMethod: "Entry Method", kcEntryValue: "Digital Deadbolt", kcUnit: "Unit",
-      kcWifiNetwork: "WiFi Network", kcWifiPassword: "Password",
-      kcWifiScan: "Scan with your phone camera to join the WiFi automatically.",
-      kcNote: "Your unique door code is sent through your <b>Airbnb messages</b> once the apartment is cleaned and ready for you — usually right around the 3:00 PM check-in time. No code yet? Just message us on Airbnb.",
-      s1Note: "Check-in is any time after <b style=\"color:var(--ink)\">3:00 PM</b>. Check-out is by <b style=\"color:var(--ink)\">10:00 AM</b>. No need to meet anyone in person — let yourself in whenever you arrive.",
-      s1LockWarning: "<b>Important:</b> on the inside of the door, the lock has a small green button. Please don't press or move it — doing so will disable the code entry from the outside, and you won't be able to get back in.",
-      s2Label: "02 — Parking", s2Title: "Where to park",
-      s2H3: "Street parking",
-      s2Body: "There's no garage at this building — parking is on the street nearby. It's metered from roughly <b style=\"color:var(--ink)\">10:00 AM to 10:00 PM</b>, at about <b style=\"color:var(--ink)\">$6 pesos per hour</b>. Outside those hours, street parking is free.",
-      s4Label: "03 — House Rules", s4Title: "While you're here",
-      s4GeneralTitle: "General",
-      s4G3: "Nothing hung on windows, balconies, or common areas",
-      s4G5: "Pets are not permitted for guests", s4G5v: "owners only",
-      s4G6: "Treat building staff with courtesy and respect",
-      s4PoolTitle: "Pool",
-      s4Pool1: "Open 7:00 AM – 10:00 PM",
-      s4Pool2: "Swimsuit required", s4Pool2v: "no diapers, no bare skin",
-      s4Pool3: "Kids under 10 need an adult with them",
-      s4Pool4: "No glass, food, or loud speakers poolside",
-      s4Pool5: "No inflatables over 60cm",
-      s4GymTitle: "Gym",
-      s4Gym1: "Open 6:00 AM – 10:00 PM",
-      s4Gym2: "Bring a towel to wipe down equipment",
-      s4Gym3: "Under 16 needs an adult present",
-      s4RoofTitle: "Rooftop",
-      s4Roof1: "No grills or open flames",
-      s4Roof2: "No private events or loudspeakers",
-      s4Roof3: "Leave the space tidy after use",
-      s4ElevTitle: "Elevator",
-      s4Elev1: "No smoking, food, or drinks inside",
-      s4Elev2: "Please don't enter dripping wet",
-      s4Elev3: "Large items need admin approval first",
-      s4Footer: "Full building regulations are posted at the front desk. Let's keep things easy for everyone.",
-      s5Label: "04 — Nearby", s5Title: "Eat, drink, explore",
-      s5RestTitle: "Restaurants &amp; cafés",
-      p1kind: "Healthy brunch", p1desc: "Right on Calle 50, just steps from the building — fresh juices, fruit plates, and avocado sandwiches. A great light option after a big night out.",
-      p2kind: "Breakfast sandwiches", p2desc: "A short walk down to 5th Ave and Calle 48 — hugely popular for breakfast sandwiches and a big menu. Expect a short wait at peak hours, it's worth it.",
-      p3kind: "Tropical breakfast", p3desc: "A leafy, shaded spot near 5th Ave and Calle 48 — known for hearty sandwiches like the McCallister. Great atmosphere for a relaxed breakfast or lunch.",
-      p4kind: "Coffee & chocolate", p4desc: "Playa's well-known coffee chain, made with Mexican chocolate and beans — a few locations along 5th Ave. Great for espresso drinks, pastries, and ice cream.",
-      p5kind: "Healthy Mexican", p5desc: "A short walk on Avenida CTM (Calle 46) — good for lunch, with fresh ingredients and a well-loved guacamole. A bit off the beaten path, but worth it.",
-      p6kind: "Convenience store", p6desc: "Just off 5th Ave for the essentials — water, snacks, and basics, open late. For a full grocery run, Chedraui Selecto on Av. 10 & Calle 34 is a short taxi ride away.",
-      mapLink: "View on Google Maps ↗",
-      s5GrocTitle: "Groceries",
-      s5bLabel: "05 — Extra Services", s5bTitle: "Make your stay easier",
-      s5bGroceryH3: "Pre-arrival grocery stocking",
-      s5bGroceryBody: "We can have your kitchen stocked before you arrive, subject to availability. The cost is 20% of the grocery total, with a $35 USD minimum charge. Please request at least one week before arrival — just message us on Airbnb with your list.",
-      s5bCleanH3: "Mid-stay cleaning",
-      s5bCleanBody: "Your reservation fee already covers a cleaning after checkout. If you'd like a cleaning during your stay, it's available for $40 USD per day, subject to availability. Please request at least one week before arrival.",
-      s6Label: "06 — Need Anything?", s6Title: "Reach us",
-      s6Who1: "Airbnb Message", s6How1: "Fastest & preferred way to reach us",
-      s6How2: "+52 984 213 6512 — ONLY if Airbnb isn't working",
-      s6Btn: "Message",
-      reLabel: "Before You Go", reTitle: "Thinking about owning<br>a place like this?",
-      reBody: "A lot of our guests fall in love with Playa del Carmen and start wondering what it would take to own here. If that's ever on your mind — now, or years from now — I'm a licensed real estate agent and happy to talk. No pressure, just a conversation.",
-      rePoweredBy: "Powered by eXp Realty",
-      reCta1: "Learn More &rarr;", reCta2: "WhatsApp Craig"
-    },
-    es: {
-      eyebrow: "Guía del Huésped",
-      heroSub: "Una elegante suite de dos recámaras en la Calle 50, en el corazón del centro de Playa del Carmen. Todo lo que necesitas para tu estancia, en un solo lugar.",
-      heroMapLink: "📍 Ver propiedad en Google Maps ↗",
-      checkinLabel: "Check-in", checkoutLabel: "Check-out", unitLabel: "Unidad",
-      hostsLabel: "Tus Anfitriones", hostsTitle: "Karla &amp; Craig",
-      hostsBody: "Karla es originaria del estado de Guanajuato, México, y ha vivido en Playa del Carmen los últimos 12 años. Craig es originario de Texas y ha vivido en México por más de 20 años. Juntos dirigen At Home Riviera Maya — esperamos que disfrutes este lugar tanto como nosotros, y estamos a un mensaje de distancia si necesitas algo durante tu estancia.",
-      s1Label: "01 — Acceso", s1Title: "Tu código de acceso",
-      kcEntryMethod: "Método de Entrada", kcEntryValue: "Cerradura Digital", kcUnit: "Unidad",
-      kcWifiNetwork: "Red WiFi", kcWifiPassword: "Contraseña",
-      kcWifiScan: "Escanea con la cámara de tu teléfono para conectarte al WiFi automáticamente.",
-      kcNote: "Tu código único de la puerta se envía por tus <b>mensajes de Airbnb</b> una vez que el departamento está limpio y listo — normalmente justo alrededor de las 3:00 PM, la hora de check-in. ¿Aún no tienes el código? Solo escríbenos por Airbnb.",
-      s1Note: "El check-in es a partir de las <b style=\"color:var(--ink)\">3:00 PM</b>. El check-out es antes de las <b style=\"color:var(--ink)\">10:00 AM</b>. No es necesario reunirte con nadie en persona — entra tú mismo cuando llegues.",
-      s1LockWarning: "<b>Importante:</b> del lado interior de la puerta, la cerradura tiene un pequeño botón verde. Por favor no lo presiones ni lo muevas — hacerlo desactivará la entrada por código desde afuera y no podrás volver a entrar.",
-      s2Label: "02 — Estacionamiento", s2Title: "Dónde estacionarte",
-      s2H3: "Estacionamiento en la calle",
-      s2Body: "Este edificio no cuenta con garaje — el estacionamiento es en la calle cercana. Tiene parquímetro aproximadamente de <b style=\"color:var(--ink)\">10:00 AM a 10:00 PM</b>, a unos <b style=\"color:var(--ink)\">$6 pesos por hora</b>. Fuera de ese horario, el estacionamiento en la calle es gratuito.",
-      s4Label: "03 — Reglamento", s4Title: "Durante tu estancia",
-      s4GeneralTitle: "General",
-      s4G3: "No colgar nada de ventanas, balcones o áreas comunes",
-      s4G5: "No se permiten mascotas para huéspedes", s4G5v: "solo propietarios",
-      s4G6: "Trata al personal del edificio con cortesía y respeto",
-      s4PoolTitle: "Alberca",
-      s4Pool1: "Abierta de 7:00 AM a 10:00 PM",
-      s4Pool2: "Traje de baño obligatorio", s4Pool2v: "no pañales, no piel descubierta",
-      s4Pool3: "Niños menores de 10 años deben estar con un adulto",
-      s4Pool4: "No vidrio, comida ni bocinas en el área de la alberca",
-      s4Pool5: "No inflables mayores a 60cm",
-      s4GymTitle: "Gimnasio",
-      s4Gym1: "Abierto de 6:00 AM a 10:00 PM",
-      s4Gym2: "Trae una toalla para limpiar el equipo",
-      s4Gym3: "Menores de 16 necesitan un adulto presente",
-      s4RoofTitle: "Rooftop",
-      s4Roof1: "No fogatas ni asadores",
-      s4Roof2: "No eventos privados ni bocinas",
-      s4Roof3: "Deja el área limpia después de usarla",
-      s4ElevTitle: "Elevador",
-      s4Elev1: "No fumar, comer ni beber dentro",
-      s4Elev2: "Por favor no entrar completamente mojado",
-      s4Elev3: "Objetos grandes requieren autorización previa de la administración",
-      s4Footer: "El reglamento completo del edificio está publicado en recepción. Mantengamos todo sencillo para todos.",
-      s5Label: "04 — Alrededores", s5Title: "Come, bebe, explora",
-      s5RestTitle: "Restaurantes y cafés",
-      p1kind: "Brunch saludable", p1desc: "En la Calle 50, a unos pasos del edificio — jugos frescos, platos de fruta y sándwiches de aguacate. Excelente opción ligera después de una noche larga.",
-      p2kind: "Sándwiches de desayuno", p2desc: "Una caminata corta hasta 5ta Avenida y Calle 48 — muy popular por sus sándwiches de desayuno y un menú extenso. Espera una breve fila en horas pico, vale la pena.",
-      p3kind: "Desayuno tropical", p3desc: "Un lugar frondoso y con sombra cerca de 5ta Avenida y Calle 48 — conocido por sándwiches abundantes como el McCallister. Gran ambiente para un desayuno o comida relajada.",
-      p4kind: "Café y chocolate", p4desc: "La cadena de café más conocida de Playa, hecha con chocolate y granos mexicanos — varias sucursales sobre la 5ta Avenida. Ideal para café espresso, pastelería y helado.",
-      p5kind: "Mexicana saludable", p5desc: "Una caminata corta por la Avenida CTM (Calle 46) — buena para comer, con ingredientes frescos y un guacamole muy querido. Un poco fuera de lo común, pero vale la pena.",
-      p6kind: "Tienda de conveniencia", p6desc: "A unos pasos de la 5ta Avenida para lo esencial — agua, snacks y básicos, abierto hasta tarde. Para una compra completa, Chedraui Selecto en Av. 10 y Calle 34 está a un corto viaje en taxi.",
-      mapLink: "Ver en Google Maps ↗",
-      s5GrocTitle: "Supermercado",
-      s5bLabel: "05 — Servicios Adicionales", s5bTitle: "Haz tu estancia más fácil",
-      s5bGroceryH3: "Surtido de despensa antes de tu llegada",
-      s5bGroceryBody: "Podemos tener tu cocina abastecida antes de que llegues, sujeto a disponibilidad. El costo es 20% del total de la compra, con un cargo mínimo de $35 USD. Por favor solicítalo con al menos una semana de anticipación — solo escríbenos por Airbnb con tu lista.",
-      s5bCleanH3: "Limpieza durante tu estancia",
-      s5bCleanBody: "La tarifa de tu reservación ya incluye una limpieza después del check-out. Si deseas una limpieza durante tu estancia, está disponible por $40 USD por día, sujeto a disponibilidad. Por favor solicítalo con al menos una semana de anticipación.",
-      s6Label: "06 — ¿Necesitas Algo?", s6Title: "Contáctanos",
-      s6Who1: "Mensaje por Airbnb", s6How1: "La forma más rápida y preferida de contactarnos",
-      s6How2: "+52 984 213 6512 — SOLO si Airbnb no funciona",
-      s6Btn: "Enviar mensaje",
-      reLabel: "Antes de Irte", reTitle: "¿Pensando en comprar<br>un lugar como este?",
-      reBody: "Muchos de nuestros huéspedes se enamoran de Playa del Carmen y comienzan a preguntarse qué se necesita para tener una propiedad aquí. Si alguna vez lo has pensado — ahora, o en unos años — soy agente inmobiliario certificado y con gusto platicamos. Sin presión, solo una conversación.",
-      rePoweredBy: "Con el respaldo de eXp Realty",
-      reCta1: "Saber M&aacute;s &rarr;", reCta2: "WhatsApp a Craig"
-    },
-    fr: {
-      eyebrow: "Guide de l'Hôte",
-      heroSub: "Une élégante suite de deux chambres sur la Calle 50, en plein cœur du centre de Playa del Carmen. Tout ce dont vous avez besoin pour votre séjour, au même endroit.",
-      heroMapLink: "📍 Voir la propriété sur Google Maps ↗",
-      checkinLabel: "Arrivée", checkoutLabel: "Départ", unitLabel: "Unité",
-      hostsLabel: "Vos Hôtes", hostsTitle: "Karla &amp; Craig",
-      hostsBody: "Karla est originaire de l'État de Guanajuato, au Mexique, et vit à Playa del Carmen depuis 12 ans. Craig est originaire du Texas et vit au Mexique depuis plus de 20 ans. Ensemble, ils dirigent At Home Riviera Maya — nous espérons que vous aimerez cet endroit autant que nous, et nous sommes à un message si vous avez besoin de quoi que ce soit pendant votre séjour.",
-      s1Label: "01 — Accès", s1Title: "Votre code d'accès",
-      kcEntryMethod: "Méthode d'Entrée", kcEntryValue: "Serrure Numérique", kcUnit: "Unité",
-      kcWifiNetwork: "Réseau WiFi", kcWifiPassword: "Mot de Passe",
-      kcWifiScan: "Scannez avec l'appareil photo de votre téléphone pour rejoindre le WiFi automatiquement.",
-      kcNote: "Votre code de porte unique est envoyé via vos <b>messages Airbnb</b> une fois l'appartement nettoyé et prêt — généralement autour de 15h00, l'heure d'arrivée. Pas encore de code ? Écrivez-nous simplement sur Airbnb.",
-      s1Note: "L'arrivée se fait à partir de <b style=\"color:var(--ink)\">15h00</b>. Le départ est avant <b style=\"color:var(--ink)\">10h00</b>. Pas besoin de rencontrer qui que ce soit en personne — entrez par vous-même à votre arrivée.",
-      s1LockWarning: "<b>Important :</b> à l'intérieur de la porte, la serrure a un petit bouton vert. Merci de ne pas y toucher ni le déplacer — cela désactiverait l'entrée par code depuis l'extérieur, et vous ne pourriez plus rentrer.",
-      s2Label: "02 — Stationnement", s2Title: "Où se garer",
-      s2H3: "Stationnement dans la rue",
-      s2Body: "Cet immeuble n'a pas de parking — le stationnement se fait dans la rue à proximité. Il est payant environ de <b style=\"color:var(--ink)\">10h00 à 22h00</b>, à environ <b style=\"color:var(--ink)\">6 pesos de l'heure</b>. En dehors de ces horaires, le stationnement dans la rue est gratuit.",
-      s4Label: "03 — Règlement Intérieur", s4Title: "Pendant votre séjour",
-      s4GeneralTitle: "Général",
-      s4G3: "Rien ne doit être suspendu aux fenêtres, balcons ou espaces communs",
-      s4G5: "Animaux non autorisés pour les invités", s4G5v: "propriétaires uniquement",
-      s4G6: "Merci de traiter le personnel de l'immeuble avec courtoisie et respect",
-      s4PoolTitle: "Piscine",
-      s4Pool1: "Ouverte de 7h00 à 22h00",
-      s4Pool2: "Maillot de bain obligatoire", s4Pool2v: "pas de couches, pas de peau nue",
-      s4Pool3: "Enfants de moins de 10 ans accompagnés d'un adulte",
-      s4Pool4: "Pas de verre, nourriture ni enceintes bruyantes au bord de la piscine",
-      s4Pool5: "Pas de gonflables de plus de 60cm",
-      s4GymTitle: "Salle de sport",
-      s4Gym1: "Ouverte de 6h00 à 22h00",
-      s4Gym2: "Apportez une serviette pour essuyer les équipements",
-      s4Gym3: "Moins de 16 ans doivent être accompagnés d'un adulte",
-      s4RoofTitle: "Rooftop",
-      s4Roof1: "Pas de barbecue ni de flammes nues",
-      s4Roof2: "Pas d'événements privés ni de haut-parleurs",
-      s4Roof3: "Laissez l'espace propre après utilisation",
-      s4ElevTitle: "Ascenseur",
-      s4Elev1: "Interdit de fumer, manger ou boire à l'intérieur",
-      s4Elev2: "Merci de ne pas entrer complètement mouillé",
-      s4Elev3: "Les objets volumineux nécessitent l'accord préalable de l'administration",
-      s4Footer: "Le règlement complet de l'immeuble est affiché à la réception. Gardons les choses simples pour tout le monde.",
-      s5Label: "04 — À Proximité", s5Title: "Manger, boire, explorer",
-      s5RestTitle: "Restaurants et cafés",
-      p1kind: "Brunch santé", p1desc: "Sur la Calle 50, à quelques pas de l'immeuble — jus frais, plateaux de fruits et sandwichs à l'avocat. Une excellente option légère après une grande soirée.",
-      p2kind: "Sandwichs petit-déjeuner", p2desc: "Une courte marche jusqu'à la 5ème Avenue et Calle 48 — très populaire pour ses sandwichs petit-déjeuner et son grand menu. Attendez-vous à une petite attente aux heures de pointe, ça en vaut la peine.",
-      p3kind: "Petit-déjeuner tropical", p3desc: "Un endroit verdoyant et ombragé près de la 5ème Avenue et Calle 48 — connu pour ses copieux sandwichs comme le McCallister. Bonne ambiance pour un petit-déjeuner ou un déjeuner tranquille.",
-      p4kind: "Café et chocolat", p4desc: "La chaîne de café bien connue de Playa, à base de chocolat et de grains mexicains — plusieurs adresses le long de la 5ème Avenue. Idéal pour un espresso, une pâtisserie ou une glace.",
-      p5kind: "Mexicain santé", p5desc: "Une courte marche sur l'Avenida CTM (Calle 46) — bon pour le déjeuner, avec des ingrédients frais et un guacamole très apprécié. Un peu à l'écart, mais ça vaut le détour.",
-      p6kind: "Supérette", p6desc: "Juste à côté de la 5ème Avenue pour l'essentiel — eau, snacks et produits de base, ouvert tard. Pour de vraies courses, Chedraui Selecto sur Av. 10 et Calle 34 est à un court trajet en taxi.",
-      mapLink: "Voir sur Google Maps ↗",
-      s5GrocTitle: "Épicerie",
-      s5bLabel: "05 — Services Supplémentaires", s5bTitle: "Facilitez votre séjour",
-      s5bGroceryH3: "Courses avant votre arrivée",
-      s5bGroceryBody: "Nous pouvons remplir votre cuisine avant votre arrivée, sous réserve de disponibilité. Le coût est de 20% du total des courses, avec un minimum de 35 USD. Merci de faire votre demande au moins une semaine avant votre arrivée — écrivez-nous simplement sur Airbnb avec votre liste.",
-      s5bCleanH3: "Ménage pendant le séjour",
-      s5bCleanBody: "Les frais de votre réservation couvrent déjà un ménage après le départ. Si vous souhaitez un ménage pendant votre séjour, il est disponible pour 40 USD par jour, sous réserve de disponibilité. Merci de faire votre demande au moins une semaine avant votre arrivée.",
-      s6Label: "06 — Besoin d'Aide ?", s6Title: "Nous contacter",
-      s6Who1: "Message Airbnb", s6How1: "Le moyen le plus rapide et privilégié de nous joindre",
-      s6How2: "+52 984 213 6512 — UNIQUEMENT si Airbnb ne fonctionne pas",
-      s6Btn: "Envoyer un message",
-      reLabel: "Avant de Partir", reTitle: "Vous pensez acheter<br>un endroit comme celui-ci ?",
-      reBody: "Beaucoup de nos invités tombent amoureux de Playa del Carmen et commencent à se demander ce qu'il faudrait pour devenir propriétaire ici. Si l'idée vous traverse l'esprit — maintenant, ou dans quelques années — je suis agent immobilier agréé et je serai heureux d'en discuter. Sans pression, juste une conversation.",
-      rePoweredBy: "Avec le soutien d'eXp Realty",
-      reCta1: "En Savoir Plus &rarr;", reCta2: "WhatsApp Craig"
-    }
-  };
+const QR='<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 35 35" shape-rendering="crispEdges" class="segno"><path class="qrline" stroke="#0c4a4e" d="M1 1.5h7m1 0h2m2 0h1m3 0h2m1 0h1m1 0h1m4 0h7m-33 1h1m5 0h1m2 0h2m1 0h1m3 0h2m2 0h3m1 0h1m1 0h1m5 0h1m-33 1h1m1 0h3m1 0h1m2 0h1m1 0h1m1 0h1m1 0h1m1 0h2m1 0h5m1 0h1m1 0h3m1 0h1m-33 1h1m1 0h3m1 0h1m2 0h3m1 0h2m6 0h3m2 0h1m1 0h3m1 0h1m-33 1h1m1 0h3m1 0h1m1 0h3m1 0h2m2 0h3m2 0h4m1 0h1m1 0h3m1 0h1m-33 1h1m5 0h1m1 0h2m1 0h1m1 0h2m1 0h3m5 0h1m1 0h1m5 0h1m-33 1h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7m-24 1h1m3 0h2m1 0h1m4 0h2m1 0h1m-24 1h7m4 0h1m3 0h1m3 0h3m4 0h2m3 0h1m-33 1h1m1 0h1m1 0h1m2 0h1m1 0h1m1 0h1m7 0h1m3 0h3m5 0h2m-33 1h1m1 0h2m1 0h6m1 0h2m1 0h2m1 0h1m3 0h1m3 0h6m-31 1h2m1 0h1m3 0h1m1 0h1m1 0h4m5 0h5m1 0h6m-33 1h1m4 0h3m1 0h3m2 0h1m3 0h1m6 0h1m1 0h2m1 0h2m-32 1h6m3 0h1m1 0h3m1 0h3m4 0h3m1 0h1m3 0h1m-31 1h2m4 0h3m1 0h2m2 0h1m3 0h1m1 0h1m1 0h1m2 0h1m1 0h2m2 0h1m-30 1h1m1 0h1m3 0h1m3 0h2m1 0h1m3 0h1m1 0h2m1 0h3m2 0h4m-33 1h3m3 0h1m1 0h1m1 0h1m1 0h2m2 0h2m1 0h4m2 0h1m2 0h1m2 0h1m-30 1h1m2 0h1m1 0h1m1 0h3m1 0h2m1 0h4m5 0h1m1 0h1m1 0h2m1 0h1m-33 1h2m1 0h4m1 0h1m2 0h2m5 0h1m1 0h2m3 0h1m1 0h1m3 0h1m-32 1h1m1 0h1m1 0h1m2 0h3m4 0h2m1 0h2m2 0h1m1 0h2m1 0h1m2 0h2m1 0h1m-28 1h7m1 0h6m1 0h1m2 0h1m1 0h1m1 0h2m1 0h1m1 0h1m-33 1h5m2 0h1m1 0h1m2 0h1m2 0h1m3 0h1m2 0h5m3 0h2m-32 1h1m1 0h2m2 0h1m2 0h1m1 0h1m1 0h1m1 0h2m1 0h1m1 0h1m1 0h1m4 0h1m1 0h3m-32 1h1m1 0h2m1 0h1m1 0h1m1 0h2m1 0h2m2 0h2m1 0h1m1 0h1m2 0h1m4 0h4m-33 1h1m5 0h1m3 0h2m2 0h1m3 0h11m3 0h1m-25 1h1m1 0h4m1 0h1m1 0h3m1 0h1m1 0h2m3 0h1m2 0h2m-33 1h7m1 0h1m2 0h2m4 0h1m2 0h1m2 0h2m1 0h1m1 0h3m-31 1h1m5 0h1m1 0h1m1 0h1m1 0h2m2 0h1m2 0h3m2 0h1m3 0h1m1 0h1m-31 1h1m1 0h3m1 0h1m1 0h3m2 0h1m2 0h5m3 0h6m-30 1h1m1 0h3m1 0h1m1 0h1m2 0h1m5 0h1m1 0h1m1 0h1m1 0h3m3 0h1m2 0h1m-33 1h1m1 0h3m1 0h1m1 0h1m2 0h1m3 0h1m1 0h1m3 0h2m1 0h1m-25 1h1m5 0h1m1 0h2m2 0h1m2 0h1m3 0h1m1 0h1m1 0h1m1 0h1m1 0h4m-31 1h7m3 0h2m1 0h1m2 0h1m2 0h1m1 0h4m2 0h2m2 0h1"/></svg>';
+const U={"en":{"guide":"Guest Guidebook","mapHome":"View property on Google Maps","tab":{"home":"Home","arrive":"Arrival","amen":"Amenities","eat":"Nearby","help":"Contact"},"back":"Back to guide","quick":"Quick access","tiles":{"own":["Want to own in Playa?","Talk with a licensed agent"],"travel":["Plan a trip anywhere","Cruises, resorts & family trips"],"extras":["Extra services","Groceries & mid-stay cleaning"],"help":["Need anything?","Message your hosts"]},"wifi":{"t":"WiFi","net":"Network","pw":"Password","copy":"Copy password","copied":"Copied ✓","scan":"Scan with your phone camera to join the WiFi automatically."},"hosts":{"t":"Your hosts","p":"Karla is originally from the state of Guanajuato, Mexico, and has called Playa del Carmen home for the past 12 years. Craig is originally from Texas and has lived in Mexico for over 20 years. Together they run At Home Riviera Maya — we hope you love this place as much as we do, and we're just a message away if you need anything during your stay.","v":"Karla & Craig"},"own":{"k":"Before you go","t":"Want to own a place like this?","lead":"A lot of our guests fall in love with Playa del Carmen and start wondering what it would take to own here. If that's ever on your mind — now, or years from now — I'm a licensed real estate agent and happy to talk. No pressure, just a conversation.","bullets":["Condos, townhomes, villas and land in Playa del Carmen, Puerto Aventuras, Akumal and Tulum","Foreign ownership through a bank trust (fideicomiso), explained in plain English","Real local guidance from an agent who has worked the Riviera Maya since 2010","Bilingual English / Spanish, from first visit to closing"],"cta":"Learn more","cta2":"WhatsApp Craig","brand":"At Home Realty · Powered by eXp Realty","wa":"Hi Craig, I'm staying at the Mayakoba townhouse and I'd like to talk about buying in Playa del Carmen.","short":"Want to own a place like this?","shortS":"Talk with Craig, a licensed agent"},"travel":{"k":"Your next getaway","t":"Planning a cruise or a trip anywhere in the world?","lead":"It isn't only about coming back here. When he isn't hosting, Craig plans cruises, resort stays and family vacations anywhere in the world through TrueBearing Journeys. Tell us where you'd like to go next and we'll help you plan it.","bullets":["Cruises, resort stays and family vacations","Anywhere in the world, from beach escapes to bigger adventures","Planned by someone who has traveled extensively for 20 years"],"cta":"Visit TrueBearing Journeys","cta2":"Ask Craig on WhatsApp","brand":"TrueBearing Journeys","wa":"Hi Craig, I'm staying at the Mayakoba townhouse and I'd like help planning a cruise or trip.","short":"Planning a cruise or a trip anywhere?","shortS":"Plan it with TrueBearing Journeys"},"sign":"Mayakoba Townhouse · At Home Riviera Maya","eat":{"all":"All","maps":"View on Google Maps"},"extras":{"k":"06 — Extra services","t":"Make your stay easier","items":[{"t":"Pre-arrival grocery stocking","p":"We can have your kitchen stocked before you arrive, subject to availability. The cost is 20% of the grocery total, with a $40 USD minimum charge. Please request at least one week before arrival — just message us on Airbnb with your list."},{"t":"Mid-stay cleaning","p":"Your reservation fee already covers a cleaning after checkout. If you'd like a cleaning during your stay, it's available for $50 USD per day, subject to availability. Please request at least one week before arrival."}]},"help":{"k":"07 — Need anything?","t":"Reach us","air":["Airbnb message","Fastest & preferred way to reach us"],"wa":["Craig (WhatsApp)","+52 984 213 6512 — ONLY if Airbnb isn't working"],"msg":"Message"},"fLabels":{"ci":"Check-in","co":"Check-out","bd":"Bedrooms","pk":"Parking","unit":"Unit"},"copyHint":"Copy"},"es":{"guide":"Guía para huéspedes","mapHome":"Ver la propiedad en Google Maps","tab":{"home":"Inicio","arrive":"Llegada","amen":"Amenidades","eat":"Cerca","help":"Contacto"},"back":"Volver a la guía","quick":"Acceso rápido","tiles":{"own":["¿Quieres comprar en Playa?","Platica con un agente con licencia"],"travel":["Planea un viaje a cualquier lugar","Cruceros, resorts y viajes en familia"],"extras":["Servicios extra","Despensa y limpieza durante la estancia"],"help":["¿Necesitas algo?","Escribe a tus anfitriones"]},"wifi":{"t":"WiFi","net":"Red","pw":"Contraseña","copy":"Copiar contraseña","copied":"Copiada ✓","scan":"Escanea con la cámara de tu teléfono para conectarte al WiFi automáticamente."},"hosts":{"t":"Tus anfitriones","p":"Karla es originaria del estado de Guanajuato, México, y desde hace 12 años Playa del Carmen es su hogar. Craig es originario de Texas y vive en México desde hace más de 20 años. Juntos dirigen At Home Riviera Maya — esperamos que ames este lugar tanto como nosotros, y estamos a un mensaje de distancia si necesitas algo durante tu estancia.","v":"Karla y Craig"},"own":{"k":"Antes de irte","t":"¿Quieres tener un lugar como este?","lead":"Muchos de nuestros huéspedes se enamoran de Playa del Carmen y empiezan a preguntarse qué se necesita para tener su propio lugar aquí. Si alguna vez lo piensas — ahora o dentro de unos años — soy agente inmobiliario con licencia y con gusto platico contigo. Sin presión, solo una conversación.","bullets":["Departamentos, casas, villas y terrenos en Playa del Carmen, Puerto Aventuras, Akumal y Tulum","Propiedad para extranjeros mediante fideicomiso bancario, explicada en palabras sencillas","Orientación local real de un agente que trabaja la Riviera Maya desde 2010","Bilingüe inglés / español, desde la primera visita hasta la firma"],"cta":"Más información","cta2":"WhatsApp a Craig","brand":"At Home Realty · Powered by eXp Realty","wa":"Hola Craig, me estoy hospedando en el townhouse de Mayakoba y me gustaría platicar sobre comprar en Playa del Carmen.","short":"¿Quieres tener un lugar como este?","shortS":"Platica con Craig, agente con licencia"},"travel":{"k":"Tu próxima escapada","t":"¿Planeas un crucero o un viaje a cualquier parte del mundo?","lead":"No se trata solo de volver aquí. Cuando no está atendiendo huéspedes, Craig planea cruceros, estancias en resorts y vacaciones en familia a cualquier parte del mundo con TrueBearing Journeys. Cuéntanos a dónde quieres ir y te ayudamos a planearlo.","bullets":["Cruceros, estancias en resorts y vacaciones en familia","A cualquier parte del mundo, desde escapadas de playa hasta grandes aventuras","Lo planea alguien que lleva 20 años viajando mucho"],"cta":"Visitar TrueBearing Journeys","cta2":"Pregúntale a Craig por WhatsApp","brand":"TrueBearing Journeys","wa":"Hola Craig, me estoy hospedando en el townhouse de Mayakoba y me gustaría ayuda para planear un crucero o viaje.","short":"¿Un crucero o un viaje a cualquier parte?","shortS":"Planéalo con TrueBearing Journeys"},"sign":"Mayakoba Townhouse · At Home Riviera Maya","eat":{"all":"Todos","maps":"Ver en Google Maps"},"extras":{"k":"06 — Servicios extra","t":"Haz tu estancia más fácil","items":[{"t":"Despensa antes de tu llegada","p":"Podemos surtir tu cocina antes de que llegues, sujeto a disponibilidad. El costo es el 20% del total de la despensa, con un cargo mínimo de $40 USD. Solicítalo al menos una semana antes de tu llegada — solo envíanos tu lista por Airbnb."},{"t":"Limpieza durante la estancia","p":"La tarifa de tu reservación ya incluye una limpieza después de tu salida. Si deseas una limpieza durante tu estancia, está disponible por $50 USD por día, sujeto a disponibilidad. Solicítala al menos una semana antes de tu llegada."}]},"help":{"k":"07 — ¿Necesitas algo?","t":"Contáctanos","air":["Mensaje por Airbnb","La forma más rápida y preferida de contactarnos"],"wa":["Craig (WhatsApp)","+52 984 213 6512 — SOLO si Airbnb no funciona"],"msg":"Mensaje"},"fLabels":{"ci":"Entrada","co":"Salida","bd":"Recámaras","pk":"Estacionamiento","unit":"Unidad"},"copyHint":"Copiar"},"fr":{"guide":"Guide du voyageur","mapHome":"Voir la propriété sur Google Maps","tab":{"home":"Accueil","arrive":"Arrivée","amen":"Services","eat":"À proximité","help":"Contact"},"back":"Retour au guide","quick":"Accès rapide","tiles":{"own":["Envie d'acheter à Playa?","Parlez à un agent titulaire d'un permis"],"travel":["Planifiez un voyage n'importe où","Croisières, resorts et voyages en famille"],"extras":["Services supplémentaires","Épicerie et ménage en cours de séjour"],"help":["Besoin d'aide?","Écrivez à vos hôtes"]},"wifi":{"t":"WiFi","net":"Réseau","pw":"Mot de passe","copy":"Copier le mot de passe","copied":"Copié ✓","scan":"Scannez avec l'appareil photo de votre téléphone pour vous connecter automatiquement au WiFi."},"hosts":{"t":"Vos hôtes","p":"Karla est originaire de l'État de Guanajuato, au Mexique, et vit à Playa del Carmen depuis 12 ans. Craig est originaire du Texas et vit au Mexique depuis plus de 20 ans. Ensemble, ils dirigent At Home Riviera Maya — nous espérons que vous aimerez cet endroit autant que nous, et nous sommes à un message près si vous avez besoin de quoi que ce soit pendant votre séjour.","v":"Karla et Craig"},"own":{"k":"Avant de partir","t":"Envie de posséder un endroit comme celui-ci?","lead":"Beaucoup de nos invités tombent amoureux de Playa del Carmen et se demandent ce qu'il faudrait pour y acheter. Si cela vous traverse l'esprit un jour — maintenant ou dans quelques années — je suis agent immobilier titulaire d'un permis et je serais heureux d'en discuter. Sans pression, juste une conversation.","bullets":["Condos, maisons de ville, villas et terrains à Playa del Carmen, Puerto Aventuras, Akumal et Tulum","L'achat par un étranger au moyen d'un fidéicommis bancaire (fideicomiso), expliqué simplement","Des conseils locaux d'un agent qui travaille dans la Riviera Maya depuis 2010","Bilingue anglais / espagnol, de la première visite à la signature"],"cta":"En savoir plus","cta2":"WhatsApp à Craig","brand":"At Home Realty · Powered by eXp Realty","wa":"Bonjour Craig, je séjourne dans la maison de ville de Mayakoba et j'aimerais discuter d'un achat à Playa del Carmen.","short":"Envie de posséder un endroit comme celui-ci?","shortS":"Parlez avec Craig, agent titulaire d'un permis"},"travel":{"k":"Votre prochaine escapade","t":"Une croisière ou un voyage n'importe où dans le monde?","lead":"Il n'est pas seulement question de revenir ici. Quand il n'accueille pas d'invités, Craig planifie des croisières, des séjours en resort et des vacances en famille partout dans le monde avec TrueBearing Journeys. Dites-nous où vous aimeriez aller et nous vous aiderons à planifier votre voyage.","bullets":["Croisières, séjours en resort et vacances en famille","Partout dans le monde, des escapades à la plage aux grandes aventures","Planifié par quelqu'un qui voyage beaucoup depuis 20 ans"],"cta":"Visiter TrueBearing Journeys","cta2":"Demander à Craig sur WhatsApp","brand":"TrueBearing Journeys","wa":"Bonjour Craig, je séjourne dans la maison de ville de Mayakoba et j'aimerais de l'aide pour planifier une croisière ou un voyage.","short":"Une croisière ou un voyage n'importe où?","shortS":"Planifiez-le avec TrueBearing Journeys"},"sign":"Mayakoba Townhouse · At Home Riviera Maya","eat":{"all":"Tous","maps":"Voir sur Google Maps"},"extras":{"k":"06 — Services supplémentaires","t":"Simplifiez votre séjour","items":[{"t":"Épicerie avant votre arrivée","p":"Nous pouvons faire garnir votre cuisine avant votre arrivée, selon la disponibilité. Le coût est de 20 % du total de l'épicerie, avec des frais minimums de 40 $ US. Veuillez en faire la demande au moins une semaine avant l'arrivée — envoyez-nous simplement votre liste sur Airbnb."},{"t":"Ménage en cours de séjour","p":"Les frais de votre réservation couvrent déjà un ménage après le départ. Si vous souhaitez un ménage pendant votre séjour, il est offert à 50 $ US par jour, selon la disponibilité. Veuillez en faire la demande au moins une semaine avant l'arrivée."}]},"help":{"k":"07 — Besoin d'aide?","t":"Joignez-nous","air":["Message Airbnb","Le moyen le plus rapide et préféré de nous joindre"],"wa":["Craig (WhatsApp)","+52 984 213 6512 — UNIQUEMENT si Airbnb ne fonctionne pas"],"msg":"Message"},"fLabels":{"ci":"Arrivée","co":"Départ","bd":"Chambres","pk":"Stationnement","unit":"Unité"},"copyHint":"Copier"}};
+const P={"slug": "gfs105", "h1a": "Grand Fifty", "h1b": "Suites № 105", "title": "Grand Fifty Suites #105", "mapq": "Grand+Fifty+Suites+Calle+50+Playa+del+Carmen", "wifi": {"net": "CONDO105", "pw": "grandfifty105_82*"}, "facts": [["ci", "3:00 PM"], ["co", "10:00 AM"], ["unit", "#105"]], "lang": {"en": {"intro": "A stylish two-bedroom suite on Calle 50, in the heart of downtown Playa del Carmen. Everything you need for your stay, in one place.", "stayWord": "Grand Fifty Suites", "sections": [{"id": "access", "i": "key", "k": "Getting in", "t": "Your access code", "s": "Door code & WiFi", "b": [{"t": "kv", "rows": [["Entry method", "Digital Deadbolt"], ["Unit", "105", true]]}, {"t": "wifi"}, {"t": "note", "x": "Your unique door code is sent through your Airbnb messages once the apartment is cleaned and ready for you — usually right around the 3:00 PM check-in time. No code yet? Just message us on Airbnb."}, {"t": "card", "h": "", "x": "Check-in is any time after 3:00 PM. Check-out is by 10:00 AM. No need to meet anyone in person — let yourself in whenever you arrive."}, {"t": "warn", "x": "<b>Important:</b> on the inside of the door, the lock has a small green button. Please don't press or move it — doing so will disable the code entry from the outside, and you won't be able to get back in."}]}, {"id": "parking", "i": "car", "k": "Parking", "t": "Where to park", "s": "Street parking", "b": [{"t": "card", "h": "Street parking", "x": "There's no garage at this building — parking is on the street nearby. It's metered from roughly 10:00 AM to 10:00 PM, at about $6 pesos per hour. Outside those hours, street parking is free."}]}, {"id": "rules", "i": "list", "k": "House rules", "t": "While you're here", "s": "Pool, gym, rooftop & elevator", "b": [{"t": "acc", "items": [{"h": "General", "open": true, "li": ["Nothing hung on windows, balconies, or common areas", "Pets are not permitted for guests (owners only)", "Treat building staff with courtesy and respect"]}, {"h": "Pool", "open": false, "li": ["Open 7:00 AM – 10:00 PM", "Swimsuit required — no diapers, no bare skin", "Kids under 10 need an adult with them", "No glass, food, or loud speakers poolside", "No inflatables over 60cm"]}, {"h": "Gym", "open": false, "li": ["Open 6:00 AM – 10:00 PM", "Bring a towel to wipe down equipment", "Under 16 needs an adult present"]}, {"h": "Rooftop", "open": false, "li": ["No grills or open flames", "No private events or loudspeakers", "Leave the space tidy after use"]}, {"h": "Elevator", "open": false, "li": ["No smoking, food, or drinks inside", "Please don't enter dripping wet", "Large items need admin approval first"]}]}, {"t": "note", "x": "Full building regulations are posted at the front desk. Let's keep things easy for everyone."}], "tab": "rules"}, {"id": "nearby", "i": "fork", "k": "Nearby", "t": "Eat, drink, explore", "s": "Restaurants, cafés & groceries", "b": [{"t": "places", "groups": [{"h": "Restaurants & cafés", "i": "fork", "items": [{"n": "Fifty Brunch", "k": "Healthy brunch", "d": "Right on Calle 50, just steps from the building — fresh juices, fruit plates, and avocado sandwiches. A great light option after a big night out.", "q": "Fifty+Brunch+Playa+del+Carmen"}, {"n": "Que Huevos", "k": "Breakfast sandwiches", "d": "A short walk down to 5th Ave and Calle 48 — hugely popular for breakfast sandwiches and a big menu. Expect a short wait at peak hours, it's worth it.", "q": "Que+Huevos+Playa+del+Carmen"}, {"n": "Capitán Sándwich", "k": "Tropical breakfast", "d": "A leafy, shaded spot near 5th Ave and Calle 48 — known for hearty sandwiches like the McCallister. Great atmosphere for a relaxed breakfast or lunch.", "q": "Capitán+Sándwich+Playa+del+Carmen"}, {"n": "Ah Cacao", "k": "Coffee & chocolate", "d": "Playa's well-known coffee chain, made with Mexican chocolate and beans — a few locations along 5th Ave. Great for espresso drinks, pastries, and ice cream.", "q": "Ah+Cacao+Playa+del+Carmen"}, {"n": "El Sangha-Rito", "k": "Healthy Mexican", "d": "A short walk on Avenida CTM (Calle 46) — good for lunch, with fresh ingredients and a well-loved guacamole. A bit off the beaten path, but worth it.", "q": "El+Sangha-Rito+Playa+del+Carmen"}]}, {"h": "Groceries", "i": "cart", "items": [{"n": "OXXO", "k": "Convenience store", "d": "Just off 5th Ave for the essentials — water, snacks, and basics, open late. For a full grocery run, Chedraui Selecto on Av. 10 & Calle 34 is a short taxi ride away.", "q": "OXXO+Playa+del+Carmen"}]}]}], "tab": "eat"}], "extras": {"g": "We can have your kitchen stocked before you arrive, subject to availability. The cost is 20% of the grocery total, with a $35 USD minimum charge. Please request at least one week before arrival — just message us on Airbnb with your list.", "c": "Your reservation fee already covers a cleaning after checkout. If you'd like a cleaning during your stay, it's available for $40 USD per day, subject to availability. Please request at least one week before arrival."}}, "es": {"intro": "Una elegante suite de dos recámaras en la Calle 50, en el corazón del centro de Playa del Carmen. Todo lo que necesitas para tu estancia, en un solo lugar.", "stayWord": "Grand Fifty Suites", "sections": [{"id": "access", "i": "key", "k": "Acceso", "t": "Tu código de acceso", "s": "Código y WiFi", "b": [{"t": "kv", "rows": [["Método de entrada", "Cerradura digital"], ["Unidad", "105", true]]}, {"t": "wifi"}, {"t": "note", "x": "Tu código de puerta único se envía por tus mensajes de Airbnb una vez que el departamento está limpio y listo — normalmente justo alrededor de las 3:00 PM, la hora de check-in. ¿Aún no tienes el código? Solo escríbenos por Airbnb."}, {"t": "card", "h": "", "x": "El check-in es a partir de las 3:00 PM. El check-out es antes de las 10:00 AM. No es necesario reunirte con nadie en persona — entra tú mismo cuando llegues."}, {"t": "warn", "x": "<b>Importante:</b> por el lado interior de la puerta, la cerradura tiene un pequeño botón verde. Por favor no lo presiones ni lo muevas — si lo haces, se desactiva la entrada con código desde afuera y no podrás volver a entrar."}]}, {"id": "parking", "i": "car", "k": "Estacionamiento", "t": "Dónde estacionarte", "s": "Estacionamiento en la calle", "b": [{"t": "card", "h": "Estacionamiento en la calle", "x": "Este edificio no tiene estacionamiento — se estaciona en la calle cercana. Hay parquímetro aproximadamente de 10:00 AM a 10:00 PM, a unos $6 pesos por hora. Fuera de ese horario, el estacionamiento en la calle es gratuito."}]}, {"id": "rules", "i": "list", "k": "Reglamento", "t": "Durante tu estancia", "s": "Alberca, gimnasio, rooftop y elevador", "b": [{"t": "acc", "items": [{"h": "General", "open": true, "li": ["No colgar nada en ventanas, balcones ni áreas comunes", "No se permiten mascotas a huéspedes (solo propietarios)", "Trata al personal del edificio con cortesía y respeto"]}, {"h": "Alberca", "open": false, "li": ["Abierta de 7:00 AM a 10:00 PM", "Traje de baño obligatorio — sin pañales, sin ir sin ropa", "Niños menores de 10 años deben estar con un adulto", "No vidrio, comida ni bocinas en el área de la alberca", "No inflables de más de 60 cm"]}, {"h": "Gimnasio", "open": false, "li": ["Abierto de 6:00 AM a 10:00 PM", "Trae una toalla para limpiar el equipo", "Menores de 16 años deben ir con un adulto"]}, {"h": "Rooftop", "open": false, "li": ["No asadores ni fuego abierto", "No eventos privados ni bocinas", "Deja el espacio limpio después de usarlo"]}, {"h": "Elevador", "open": false, "li": ["No fumar, comer ni beber dentro", "Por favor no entres escurriendo agua", "Los objetos grandes requieren aprobación de la administración"]}]}, {"t": "note", "x": "El reglamento completo del edificio está publicado en la recepción. Mantengamos todo sencillo para todos."}], "tab": "rules"}, {"id": "nearby", "i": "fork", "k": "Alrededores", "t": "Come, bebe, explora", "s": "Restaurantes, cafés y súper", "b": [{"t": "places", "groups": [{"h": "Restaurantes y cafés", "i": "fork", "items": [{"n": "Fifty Brunch", "k": "Brunch saludable", "d": "Justo en la Calle 50, a pasos del edificio — jugos frescos, platos de fruta y sándwiches de aguacate. Una gran opción ligera después de una noche larga.", "q": "Fifty+Brunch+Playa+del+Carmen"}, {"n": "Que Huevos", "k": "Sándwiches de desayuno", "d": "Una caminata corta hasta la 5ta Avenida y Calle 48 — muy popular por sus sándwiches de desayuno y su amplio menú. Espera un poco en horas pico, vale la pena.", "q": "Que+Huevos+Playa+del+Carmen"}, {"n": "Capitán Sándwich", "k": "Desayuno tropical", "d": "Un lugar con árboles y sombra cerca de la 5ta Avenida y Calle 48 — conocido por sus abundantes sándwiches como el McCallister. Gran ambiente para un desayuno o comida relajada.", "q": "Capitán+Sándwich+Playa+del+Carmen"}, {"n": "Ah Cacao", "k": "Café y chocolate", "d": "La conocida cadena de café de Playa, hecha con chocolate y granos mexicanos — varias sucursales sobre la 5ta Avenida. Ideal para espresso, pasteles y helado.", "q": "Ah+Cacao+Playa+del+Carmen"}, {"n": "El Sangha-Rito", "k": "Mexicana saludable", "d": "Una caminata corta por la Avenida CTM (Calle 46) — bueno para comer, con ingredientes frescos y un guacamole muy querido. Un poco apartado, pero vale la pena.", "q": "El+Sangha-Rito+Playa+del+Carmen"}]}, {"h": "Supermercado", "i": "cart", "items": [{"n": "OXXO", "k": "Tienda de conveniencia", "d": "Muy cerca de la 5ta Avenida para lo básico — agua, botanas y básicos, abierto hasta tarde. Para un súper completo, Chedraui Selecto en Av. 10 y Calle 34 queda a un corto trayecto en taxi.", "q": "OXXO+Playa+del+Carmen"}]}]}], "tab": "eat"}], "extras": {"g": "Podemos tener tu cocina abastecida antes de que llegues, sujeto a disponibilidad. El costo es 20% del total de la compra, con un cargo mínimo de $35 USD. Por favor solicítalo con al menos una semana de anticipación — solo escríbenos por Airbnb con tu lista.", "c": "La tarifa de tu reservación ya incluye una limpieza después del check-out. Si deseas una limpieza durante tu estancia, está disponible por $40 USD por día, sujeto a disponibilidad. Por favor solicítalo con al menos una semana de anticipación."}}, "fr": {"intro": "Une suite élégante de deux chambres sur la Calle 50, au cœur du centre de Playa del Carmen. Tout ce dont vous avez besoin pour votre séjour, au même endroit.", "stayWord": "Grand Fifty Suites", "sections": [{"id": "access", "i": "key", "k": "Accès", "t": "Votre code d'accès", "s": "Code et WiFi", "b": [{"t": "kv", "rows": [["Mode d'entrée", "Serrure numérique"], ["Unité", "105", true]]}, {"t": "wifi"}, {"t": "note", "x": "Votre code de porte personnel est envoyé via vos messages Airbnb une fois l'appartement nettoyé et prêt — généralement autour de 15h00, l'heure d'arrivée. Pas encore de code ? Écrivez-nous simplement sur Airbnb."}, {"t": "card", "h": "", "x": "L'arrivée se fait à partir de 15h00. Le départ est avant 10h00. Pas besoin de rencontrer qui que ce soit en personne — entrez par vous-même à votre arrivée."}, {"t": "warn", "x": "<b>Important :</b> à l'intérieur de la porte, la serrure possède un petit bouton vert. Merci de ne pas appuyer dessus ni le déplacer — cela désactive la saisie du code depuis l'extérieur et vous ne pourriez plus rentrer."}]}, {"id": "parking", "i": "car", "k": "Stationnement", "t": "Où se garer", "s": "Stationnement dans la rue", "b": [{"t": "card", "h": "Stationnement dans la rue", "x": "Cet immeuble n'a pas de garage — on se gare dans la rue à proximité. Le stationnement est payant d'environ 10h00 à 22h00, à environ 6 pesos de l'heure. En dehors de ces horaires, il est gratuit."}]}, {"id": "rules", "i": "list", "k": "Règlement intérieur", "t": "Pendant votre séjour", "s": "Piscine, salle de sport, rooftop, ascenseur", "b": [{"t": "acc", "items": [{"h": "Général", "open": true, "li": ["Rien ne doit être suspendu aux fenêtres, balcons ou parties communes", "Animaux non autorisés pour les invités (propriétaires uniquement)", "Merci de traiter le personnel de l'immeuble avec courtoisie et respect"]}, {"h": "Piscine", "open": false, "li": ["Ouverte de 7h00 à 22h00", "Maillot de bain obligatoire — pas de couches, pas de nudité", "Enfants de moins de 10 ans accompagnés d'un adulte", "Pas de verre, de nourriture ni d'enceintes au bord de la piscine", "Pas de bouées gonflables de plus de 60 cm"]}, {"h": "Salle de sport", "open": false, "li": ["Ouverte de 6h00 à 22h00", "Apportez une serviette pour essuyer les appareils", "Les moins de 16 ans doivent être accompagnés d'un adulte"]}, {"h": "Rooftop", "open": false, "li": ["Pas de grills ni de flammes nues", "Pas d'événements privés ni d'enceintes", "Laissez l'espace propre après usage"]}, {"h": "Ascenseur", "open": false, "li": ["Interdit de fumer, manger ou boire à l'intérieur", "Merci de ne pas entrer trempé", "Les objets volumineux nécessitent l'accord de l'administration"]}]}, {"t": "note", "x": "Le règlement complet de l'immeuble est affiché à la réception. Gardons les choses simples pour tout le monde."}], "tab": "rules"}, {"id": "nearby", "i": "fork", "k": "À proximité", "t": "Manger, boire, explorer", "s": "Restaurants, cafés et courses", "b": [{"t": "places", "groups": [{"h": "Restaurants et cafés", "i": "fork", "items": [{"n": "Fifty Brunch", "k": "Brunch healthy", "d": "Directement sur la Calle 50, à deux pas de l'immeuble — jus frais, assiettes de fruits et sandwichs à l'avocat. Une excellente option légère après une grande soirée.", "q": "Fifty+Brunch+Playa+del+Carmen"}, {"n": "Que Huevos", "k": "Sandwichs petit-déjeuner", "d": "À quelques pas de la 5ème Avenue et de la Calle 48 — très populaire pour ses sandwichs du matin et son grand menu. Un peu d'attente aux heures de pointe, ça vaut le coup.", "q": "Que+Huevos+Playa+del+Carmen"}, {"n": "Capitán Sándwich", "k": "Petit-déjeuner tropical", "d": "Un endroit verdoyant et ombragé près de la 5ème Avenue et de la Calle 48 — connu pour ses sandwichs copieux comme le McCallister. Super ambiance pour un petit-déjeuner ou un déjeuner détendu.", "q": "Capitán+Sándwich+Playa+del+Carmen"}, {"n": "Ah Cacao", "k": "Café et chocolat", "d": "La célèbre chaîne de café de Playa, préparée avec du chocolat et des grains mexicains — plusieurs adresses le long de la 5ème Avenue. Idéal pour un expresso, des pâtisseries et des glaces.", "q": "Ah+Cacao+Playa+del+Carmen"}, {"n": "El Sangha-Rito", "k": "Mexicain healthy", "d": "Une courte marche sur l'Avenida CTM (Calle 46) — parfait pour le déjeuner, avec des ingrédients frais et un guacamole très apprécié. Un peu à l'écart, mais ça vaut le détour.", "q": "El+Sangha-Rito+Playa+del+Carmen"}]}, {"h": "Épicerie", "i": "cart", "items": [{"n": "OXXO", "k": "Supérette", "d": "Tout près de la 5ème Avenue pour l'essentiel — eau, en-cas et produits de base, ouvert tard. Pour de vraies courses, le Chedraui Selecto à l'Av. 10 et Calle 34 est à un court trajet en taxi.", "q": "OXXO+Playa+del+Carmen"}]}]}], "tab": "eat"}], "extras": {"g": "Nous pouvons remplir votre cuisine avant votre arrivée, sous réserve de disponibilité. Le coût est de 20% du total des courses, avec un minimum de 35 USD. Merci de faire votre demande au moins une semaine avant votre arrivée — écrivez-nous simplement sur Airbnb avec votre liste.", "c": "Les frais de votre réservation couvrent déjà un ménage après le départ. Si vous souhaitez un ménage pendant votre séjour, il est disponible pour 40 USD par jour, sous réserve de disponibilité. Merci de faire votre demande au moins une semaine avant votre arrivée."}}}};
+const PHOTO=P.photo||(P.slug+'-hero.jpg');
+const WA='https://wa.me/529842136512';
+const RE_URL='https://exprealtymx.com/guides/welcome.html';
+const TR_URL='https://truebearingjourneys.com';
+const MAP_HOME='https://www.google.com/maps/search/?api=1&query='+P.mapq;
 
-  function applyLang(lang){
-    document.querySelectorAll('[data-i18n]').forEach(el=>{
-      const key = el.getAttribute('data-i18n');
-      const dict = translations[lang] || translations.en;
-      if(dict[key] !== undefined){
-        el.innerHTML = dict[key];
-      }
-    });
-    document.querySelectorAll('.lang-btn').forEach(btn=>{
-      btn.classList.toggle('active', btn.getAttribute('data-lang-btn') === lang);
-    });
-    document.documentElement.setAttribute('lang', lang);
-    try{ localStorage.setItem('gfs105-lang', lang); }catch(e){}
-  }
+const IC={
+ home:'<path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/>',
+ key:'<circle cx="8" cy="15" r="4"/><path d="M11 12l9-9"/><path d="M16 7l3 3"/><path d="M14 9l2 2"/>',
+ waves:'<path d="M3 9c3-3 6 3 9 0s6 3 9 0"/><path d="M3 15c3-3 6 3 9 0s6 3 9 0"/>',
+ fork:'<path d="M7 3v8M5 3v5a2 2 0 0 0 4 0V3M7 11v10"/><path d="M17 3c-2 2-3 5-3 8h3v10"/>',
+ spark:'<path d="M12 3l2.2 5.8L20 11l-5.8 2.2L12 19l-2.2-5.8L4 11l5.8-2.2z"/>',
+ chat:'<path d="M4 5h16v11H9l-5 4z"/>',
+ cart:'<path d="M3 4h2l2 11h11l2-8H6"/><circle cx="9" cy="19" r="1.3"/><circle cx="17" cy="19" r="1.3"/>',
+ coffee:'<path d="M4 9h13v5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5z"/><path d="M17 10h2a2 2 0 0 1 0 4h-2"/><path d="M8 3v3M12 3v3"/>',
+ map:'<path d="M12 21s7-6 7-12a7 7 0 0 0-14 0c0 6 7 12 7 12z"/><circle cx="12" cy="9" r="2.5"/>',
+ car:'<path d="M5 16V11l2-5h10l2 5v5"/><path d="M3 16h18v3H3z"/><circle cx="7.5" cy="16" r="1"/><circle cx="16.5" cy="16" r="1"/>',
+ list:'<path d="M8 6h12M8 12h12M8 18h12"/><path d="M4 6h.01M4 12h.01M4 18h.01"/>',
+ tub:'<path d="M3 12h18v3a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4z"/><path d="M6 12V7a2 2 0 0 1 4 0"/><path d="M8 3c1 1-1 2 0 3M13 3c1 1-1 2 0 3"/>',
+ sun:'<circle cx="12" cy="12" r="4"/><path d="M12 3v2M12 19v2M3 12h2M19 12h2M5.6 5.6l1.4 1.4M17 17l1.4 1.4M5.6 18.4L7 17M17 7l1.4-1.4"/>',
+ info:'<circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.01"/>',
+ sale:'<path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M12 13v5M10 14.5c0-1 4-1 4 0s-4 1-4 2.5 4 1.5 4 .5"/>',
+ plane:'<path d="M21 3L3 10l7 3 3 7z"/><path d="M10 13l11-10"/>'
+};
+const svg=(n)=>`<svg viewBox="0 0 24 24" aria-hidden="true">${IC[n]||IC.info}</svg>`;
 
-  document.querySelectorAll('.lang-btn').forEach(btn=>{
-    btn.addEventListener('click', ()=> applyLang(btn.getAttribute('data-lang-btn')));
-  });
+let lang='en';
+try{const u=new URLSearchParams(location.search).get('lang');const s=localStorage.getItem(P.slug+'-lang');lang=(['en','es','fr'].includes(u)?u:(['en','es','fr'].includes(s)?s:(navigator.language||'en').slice(0,2)));if(!U[lang])lang='en';}catch(e){if(!U[lang])lang='en';}
+let placeFilter=0;
+const $=(s)=>document.querySelector(s);
+const T=()=>U[lang];
+const D=()=>P.lang[lang]||P.lang.en;
+const waLink=(txt)=>`${WA}?text=${encodeURIComponent(txt)}`;
 
-  let initialLang = 'en';
-  try{
-    const saved = localStorage.getItem('gfs105-lang');
-    if(saved && translations[saved]) initialLang = saved;
-  }catch(e){}
-  applyLang(initialLang);
+/* sections: property-specific + shared extras & contact */
+function sections(){
+  const d=D(),u=T();
+  const out=d.sections.map(x=>x);
+  out.push({id:'extras',i:'spark',k:u.extras.k,t:u.extras.t,s:u.tiles.extras[1],b:[
+    {t:'card',h:u.extras.items[0].t,x:d.extras.g},
+    {t:'card',h:d.extras.t2||u.extras.items[1].t,x:d.extras.c}]});
+  out.push({id:'contact',i:'chat',k:u.help.k,t:u.help.t,s:u.tiles.help[1],b:[{t:'contact'}]});
+  out.forEach((x,i)=>{x.k=String(i+1).padStart(2,'0')+' — '+String(x.k).replace(/^\d+\s*[—-]\s*/,'');});
+  return out;
+}
+const secById=(id)=>sections().find(s=>s.id===id);
 
-  const io = new IntersectionObserver((entries)=>{
-    entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('visible'); } });
-  }, {threshold:0.1});
-  document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+/* components */
+function hero(){const d=D(),u=T();return `
+<section class="hero">
+  <svg class="art" viewBox="0 0 800 520" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+    <circle cx="640" cy="120" r="64" fill="#F6DDA6" opacity=".9"/>
+    <circle cx="640" cy="120" r="96" fill="#F6DDA6" opacity=".18"/>
+    <path d="M0 430c80-26 140 26 220 0s140-26 220 0 140 26 220 0 100-18 140-8V520H0z" fill="#fff" opacity=".10"/>
+    <path d="M0 470c80-22 140 22 220 0s140-22 220 0 140 22 220 0 100-14 140-6V520H0z" fill="#fff" opacity=".14"/>
+    <g fill="#082F32" opacity=".42"><path d="M90 520c4-90 10-170 40-250-10 16-34 30-62 36 22-4 46-20 60-44-14-8-44-6-70 6 28-24 60-26 80-14-4-24-24-42-52-48 34-4 58 14 66 44 8-30 30-48 62-46-24 8-42 26-46 52 24-12 56-8 74 14-30-6-54 0-70 14 20 8 36 30 40 52-14-24-34-34-52-30-18 70-18 140-14 214z"/></g>
+    <g fill="#082F32" opacity=".30"><path d="M720 520c-2-70-8-130-30-190 8 12 26 22 48 26-18-4-36-16-46-34 12-6 34-4 54 4-22-18-46-20-62-10 4-18 18-32 40-36-26-2-44 10-52 32-6-22-22-36-46-34 18 6 32 20 34 40-18-10-42-6-56 10 22-4 42 0 54 10-16 6-28 22-32 40 10-18 26-26 40-22 12 54 14 106 12 164z"/></g>
+  </svg>
+  <img class="photo" src="${PHOTO}" alt="" onerror="this.remove()">
+  <div class="shade"></div>
+  <div class="wrap in">
+    <div class="kicker">${u.guide}</div>
+    <h1>${P.h1a}<br><em>${P.h1b}</em></h1>
+    <p>${d.intro}</p>
+    <a class="pill" href="${MAP_HOME}" target="_blank" rel="noopener">📍 ${u.mapHome} ↗</a>
+  </div>
+</section>`;}
+function facts(){const F=T().fLabels;const f=P.facts.map(x=>[x[0]==='ci'?(D().ciV||x[1]):x[0]==='co'?(D().coV||x[1]):x[1],F[x[0]]||x[0]]);
+ return `<div class="wrap"><div class="facts" style="grid-template-columns:repeat(${f.length},1fr)">${f.map(x=>`<div class="fact"><b>${x[0]}</b><span>${x[1]}</span></div>`).join('')}</div></div>`;}
+function wifiCard(){const W=T().wifi;return `
+<div class="card wifi">
+ <div><h3>${W.t}</h3>
+  <div class="row"><span class="lbl">${W.net}</span><span class="val">${P.wifi.net}</span></div>
+  <div class="row"><span class="lbl">${W.pw}</span><span class="val">${P.wifi.pw}</span></div>
+  <button class="copy" data-copy="${P.wifi.pw}" data-ok="${W.copied}">${W.copy}</button>
+  <p class="small">${W.scan}</p></div>
+ <div class="qr">${QR}</div>
+</div>`;}
+function tile(sec){return `<a class="tile" href="#/s/${sec.id}"><span class="ic">${svg(sec.i)}</span><b>${sec.t}</b>${sec.s?`<small>${sec.s}</small>`:''}</a>`;}
+function promoRE(nh){const O=T().own;return `
+<section class="promo re">
+ ${nh?'':`<div class="k">${O.k}</div><h3>${O.t}</h3>`}<p>${O.lead}</p>
+ <ul>${O.bullets.map(b=>`<li>${b}</li>`).join('')}</ul>
+ <div class="btns"><a class="btn g" href="${RE_URL}" target="_blank" rel="noopener">${O.cta} →</a><a class="btn w" href="${waLink(O.wa.replace(/the Mayakoba townhouse|el townhouse de Mayakoba|la maison de ville de Mayakoba/,'__X__').replace('__X__',D().stayWord))}" target="_blank" rel="noopener">${O.cta2}</a></div>
+ <div class="brandline">${O.brand}</div>
+</section>`;}
+function promoTR(nh){const R=T().travel;return `
+<section class="promo tr">
+ ${nh?'':`<div class="k">${R.k}</div><h3>${R.t}</h3>`}<p>${R.lead}</p>
+ <ul>${R.bullets.map(b=>`<li>${b}</li>`).join('')}</ul>
+ <div class="btns"><a class="btn g" href="${TR_URL}" target="_blank" rel="noopener">${R.cta} →</a><a class="btn w" href="${waLink(R.wa.replace(/the Mayakoba townhouse|el townhouse de Mayakoba|la maison de ville de Mayakoba/,'__X__').replace('__X__',D().stayWord))}" target="_blank" rel="noopener">${R.cta2}</a></div>
+ <div class="brandline">${R.brand}</div>
+</section>`;}
+function footer(skip){const O=T().own,R=T().travel;
+ return `<div class="foot wrap">
+ ${skip==='own'?'':`<a class="band" href="#/own"><div><b>${O.short}</b><span>${O.shortS}</span></div><em>→</em></a>`}
+ ${skip==='travel'?'':`<a class="band" href="#/travel"><div><b>${R.short}</b><span>${R.shortS}</span></div><em>→</em></a>`}
+ <p class="sign">${P.h1a.replace(/<[^>]*>/g,'')} ${P.h1b.replace(/<[^>]*>/g,'')} · At Home Riviera Maya</p></div>`;}
+function pagehead(k,title,sub){return `<section class="pagehead"><div class="wrap"><a class="back backw" href="#/">← ${T().back}</a><div class="kicker">${k}</div><h1>${title}</h1>${sub?`<p>${sub}</p>`:''}</div></section>`;}
+
+/* blocks */
+function block(b){
+ const u=T();
+ switch(b.t){
+  case 'p': return `<p class="lead">${b.x}</p>`;
+  case 'card': return `<div class="card">${b.h?`<h3>${b.h}</h3>`:''}<p>${b.x}</p></div>`;
+  case 'note': return `<div class="note">${b.x}</div>`;
+  case 'warn': return `<div class="warn">${b.x}</div>`;
+  case 'wifi': return wifiCard();
+  case 'kv': return `<div class="kvs">${b.rows.map(r=>`<div class="kv"><span class="kl">${r[0]}</span><b class="kvv">${r[1]}</b>${r[2]?`<button class="kcopy" data-copy="${r[2]===true?r[1]:r[2]}" data-ok="✓">${u.wifi.copy.split(' ')[0]}</button>`:''}</div>`).join('')}</div>`;
+  case 'steps': return `${b.h?`<div class="eyebrow">${b.h}</div>`:''}<ol class="steps">${b.items.map(s=>`<li>${s}</li>`).join('')}</ol>`;
+  case 'hours': return `<div class="hours" style="margin-top:10px">${b.items.map(h=>`<div class="hr"><b>${h[0]}</b><span>${h[1]}</span></div>`).join('')}</div>`;
+  case 'h': return `<div class="eyebrow">${b.x}</div>`;
+  case 'acc': return b.items.map(a=>`<details${a.open?' open':''}><summary>${a.h}</summary><ul>${a.li.map(x=>`<li>${x}</li>`).join('')}</ul></details>`).join('');
+  case 'places': {
+    const gs=b.groups;const chips=gs.length>1?`<div class="chips" style="margin-top:16px"><button class="chip ${placeFilter===0?'on':''}" data-pf="0">${u.eat.all}</button>${gs.map((g,i)=>`<button class="chip ${placeFilter===i+1?'on':''}" data-pf="${i+1}">${g.h}</button>`).join('')}</div>`:'';
+    const items=gs.flatMap((g,i)=>(placeFilter===0||placeFilter===i+1)?[...(g.note?[{note:g.note}]:[]),...g.items.map(p=>({...p,i:g.i||'fork',g:g.h}))]:[]);
+    return chips+items.map(p=>p.note?`<div class="note">${p.note}</div>`:`<div class="card place"><div class="ph">${svg(p.i)}</div><div>${p.k?`<span class="tag">${p.k}</span>`:''}<h3 style="margin-top:6px">${p.n}</h3><p>${p.d}</p>${p.nm?'':`<a class="maplink" href="https://www.google.com/maps/search/?api=1&query=${p.q}" target="_blank" rel="noopener">${svg('map').replace('<svg','<svg width="18" height="18" style="stroke:currentColor;fill:none;stroke-width:1.8"')} ${u.eat.maps} ↗</a>`}</div></div>`).join('');}
+  case 'contact': return `
+  <div class="card"><span class="tag">★</span><h3 style="margin-top:8px">${u.help.air[0]}</h3><p>${u.help.air[1]}</p></div>
+  <div class="card"><h3>${u.help.wa[0]}</h3><p>${u.help.wa[1]}</p><div class="btns"><a class="btn w" href="${WA}" target="_blank" rel="noopener">${u.help.msg}</a></div></div>
+  ${promoRE()}`;
+ }
+ return '';
+}
+
+/* views */
+const V={
+home(){const u=T(),d=D();const secs=sections();const tiles=secs.filter(s=>s.id!=='contact');
+ return `${hero()}${facts()}
+ <div class="wrap">
+  <div class="eyebrow">${u.quick}</div>
+  <div class="tiles">${tiles.concat(secs.filter(s=>s.id==='contact')).map(tile).join('')}</div>
+  ${wifiCard()}
+  <div class="card"><span class="tag">${u.hosts.t}</span><h3 style="margin-top:8px">${u.hosts.v}</h3><p>${u.hosts.p}</p></div>
+  ${promoRE()}${promoTR()}
+ </div>
+ <div class="foot wrap"><p class="sign">${P.h1a.replace(/<[^>]*>/g,'')} ${P.h1b.replace(/<[^>]*>/g,'')} · At Home Riviera Maya</p></div>`;},
+sec(id){const s=secById(id)||secById('contact');return `${pagehead(s.k,s.t,s.lead||'')}<div class="wrap">${s.b.map(block).join('')}</div>${footer(id==='contact'?'own':'')}`;},
+own(){const O=T().own;return `${pagehead(O.k,O.t)}<div class="wrap">${promoRE(true)}</div>${footer('own')}`;},
+travel(){const R=T().travel;return `${pagehead(R.k,R.t)}<div class="wrap">${promoTR(true)}</div>${footer('travel')}`;}
+};
+
+function renderTabs(cur){const u=T();const secs=sections();const first=secs[0].id;
+ const rules=(secs.find(s=>s.tab==='rules')||secs[1]).id;const near=(secs.find(s=>s.tab==='eat')||secs[2]).id;
+ const items=[['#/','home','home',u.tab.home],['#/s/'+first,first,secs[0].i,u.tab.arrive],['#/s/'+rules,rules,'list',(lang==='es'?'Reglas':lang==='fr'?'Règles':'Rules')],['#/s/'+near,near,'fork',u.tab.eat],['#/s/contact','contact','chat',u.tab.help]];
+ $('#tabs .wrap').innerHTML=items.map(i=>`<a href="${i[0]}" class="${cur===i[1]?'on':''}">${svg(i[2])}<span>${i[3]}</span></a>`).join('');}
+function render(scroll){
+  const h=(location.hash||'#/').replace(/^#/,'');let cur='home',html;
+  if(h.startsWith('/s/')){cur=h.slice(3);html=V.sec(cur);}
+  else if(h==='/own'){cur='own';html=V.own();}
+  else if(h==='/travel'){cur='travel';html=V.travel();}
+  else{html=V.home();}
+  document.documentElement.lang=lang;
+  document.title=P.title+' — '+(lang==='es'?'Guía para huéspedes':lang==='fr'?'Guide du voyageur':'Guest Guidebook');
+  $('#app').innerHTML=`<div class="view">${html}</div>`;
+  document.querySelectorAll('#lang button').forEach(b=>b.classList.toggle('on',b.dataset.l===lang));
+  renderTabs(cur);
+  if(scroll)window.scrollTo(0,0);
+}
+document.addEventListener('click',e=>{
+  const lb=e.target.closest('#lang button');if(lb){lang=lb.dataset.l;try{localStorage.setItem(P.slug+'-lang',lang)}catch(_){}render(false);return;}
+  const cp=e.target.closest('[data-copy]');if(cp){const txt=cp.dataset.copy,ok=cp.dataset.ok,orig=cp.textContent;
+    const done=()=>{cp.textContent=ok;cp.classList.add('ok');setTimeout(()=>{cp.textContent=orig;cp.classList.remove('ok')},1800)};
+    if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(txt).then(done,()=>{fallbackCopy(txt);done()})}else{fallbackCopy(txt);done()}return;}
+  const ch=e.target.closest('[data-pf]');if(ch){placeFilter=+ch.dataset.pf;render(false);return;}
+});
+function fallbackCopy(txt){const a=document.createElement('textarea');a.value=txt;a.style.position='fixed';a.style.opacity='0';document.body.appendChild(a);a.select();try{document.execCommand('copy')}catch(_){}a.remove();}
+window.addEventListener('hashchange',()=>{placeFilter=0;render(true);});
+render(false);
 </script>
-
 </body>
 </html>
